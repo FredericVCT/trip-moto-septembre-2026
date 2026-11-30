@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN lundi 30, <b>journée sèche et calme</b> : aucun modèle ne donne de pluie (0 % de risque), vent faible (rafales 11 km/h), froid le matin (2° vers 7h-9h selon AROME et Météo-France) puis 7° selon AROME et Météo-France, jusqu'à 11° selon ECMWF l'après-midi. Ensuite <b>temps sec durable</b> jusqu'au 8 décembre : risque de pluie partout sous 25 %, matinées entre 0 et 7°. Un peu plus de vent de nord les 3 et 4 (rafales jusqu'à 39 à 45 km/h selon ECMWF et GFS), sans atteindre le seuil de vent fort. Ni orage.",
- "agreement": "Lundi 30 et mardi 1er, tous les modèles à 0 mm. Du 2 au 8 décembre, tous les modèles quasi secs, sauf ECMWF 2,4 mm le 4 et AIFS 6,0 mm le 8. Vent : GFS le plus venteux (45 km/h le 4, 40 à 41 les 6 et 7), les autres sous 40. Orage : aucun modèle n'en prévoit. Au-delà de mardi, ce sont des tendances.",
- "changes": "Prévisions stables par rapport à hier soir, avec des après-midi un peu moins froids les 5 et 6 décembre (11° au lieu de 7 à 8).",
+ "headline": "DEMAIN mardi 1er décembre, <b>journée sèche et calme</b> : aucun modèle ne donne de pluie (1 % de risque), vent faible (rafales 13 km/h), 6° le matin et 9° l'après-midi selon AROME et Météo-France, plus froid au lever du jour selon ECMWF (2°). Ensuite <b>temps sec durable</b> jusqu'au 9 décembre : risque de pluie partout à 20 % ou moins. Journées très froides les 6 et 7 (pas plus de 5°). Un peu de vent de nord les 8 et 9 (rafales jusqu'à 41 km/h selon ECMWF), sans vent fort. Ni orage.",
+ "agreement": "Mardi 1er et mercredi 2, tous les modèles à 0,2 mm ou moins. Du 3 au 9 décembre, tous les modèles quasi secs, sauf UKMO 3,8 mm le 5 et ECMWF 3,1 mm le 8. Vent : aucun modèle au-dessus de 41 km/h (ECMWF les 8 et 9). Orage : aucun modèle n'en prévoit. Au-delà de mercredi, ce sont des tendances.",
+ "changes": "Toujours sec. Le vent de nord prévu le 4 disparaît (rafales 13 km/h contre 30). Les 6 et 7 deviennent nettement plus froids l'après-midi (5° au lieu de 9 à 11), le 8 un peu moins (8° au lieu de 4).",
  "days": {
-  "2026-11-30": ["cloud", "Sec, calme, froid le matin", "Demain"],
-  "2026-12-01": ["cloud", "Sec, frais", "Tendance"],
+  "2026-12-01": ["cloud", "Sec et calme", "Demain"],
   "2026-12-02": ["cloud", "Sec", "Tendance"],
-  "2026-12-03": ["cloud", "Plutôt sec, vent de nord", "Tendance"],
-  "2026-12-04": ["cloud", "Sec, vent de nord", "Tendance"],
-  "2026-12-05": ["cloud", "Sec", "Tendance"],
-  "2026-12-06": ["cloud", "Sec", "Tendance"],
-  "2026-12-07": ["cloud", "Sec, froid le matin", "Tendance"],
-  "2026-12-08": ["cloud", "Plutôt sec, très froid", "Tendance"]
+  "2026-12-03": ["cloud", "Plutôt sec", "Tendance"],
+  "2026-12-04": ["cloud", "Plutôt sec, froid le matin", "Tendance"],
+  "2026-12-05": ["cloud", "Plutôt sec, froid le matin", "Tendance"],
+  "2026-12-06": ["cloud", "Sec, très froid", "Tendance"],
+  "2026-12-07": ["cloud", "Sec, très froid", "Tendance"],
+  "2026-12-08": ["cloud", "Plutôt sec, vent de nord", "Tendance"],
+  "2026-12-09": ["cloud", "Plutôt sec, vent de nord", "Tendance"]
  },
  "tips": [
-  "Sorties moto : demain lundi 30 et mardi 1er sont de bonnes journées (secs, sans vent), à partir de la fin de matinée à cause du froid ; vent de nord un peu plus sensible les 3 et 4.",
-  "Jardin : pas d'arrosage nécessaire ; garder les protections antigel pour les plantes sensibles (matinées proches de 0°).",
-  "Linge : lundi 30 ou mardi 1er en journée.",
-  "Vêtements : gants et couches chaudes à moto, matinées entre 0 et 7° toute la semaine."
+  "Sorties moto : demain mardi 1er et mercredi 2 sont de bonnes journées (secs, sans vent), mieux à partir de la fin de matinée à cause du froid ; journées les 6 et 7 très froides (5° maximum).",
+  "Jardin : pas d'arrosage nécessaire ; garder les protections antigel pour les plantes sensibles.",
+  "Linge : mardi 1er ou mercredi 2 en journée (séchage lent par ce froid).",
+  "Vêtements : gants et couches chaudes à moto, matinées entre 1 et 6°."
  ]
 }
