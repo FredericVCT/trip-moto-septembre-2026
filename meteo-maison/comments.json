@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN mardi 1er décembre, <b>journée sèche et calme</b> : aucun modèle ne donne de pluie (1 % de risque), vent faible (rafales 13 km/h), 6° le matin et 9° l'après-midi selon AROME et Météo-France, plus froid au lever du jour selon ECMWF (2°). Ensuite <b>temps sec durable</b> jusqu'au 9 décembre : risque de pluie partout à 20 % ou moins. Journées très froides les 6 et 7 (pas plus de 5°). Un peu de vent de nord les 8 et 9 (rafales jusqu'à 41 km/h selon ECMWF), sans vent fort. Ni orage.",
- "agreement": "Mardi 1er et mercredi 2, tous les modèles à 0,2 mm ou moins. Du 3 au 9 décembre, tous les modèles quasi secs, sauf UKMO 3,8 mm le 5 et ECMWF 3,1 mm le 8. Vent : aucun modèle au-dessus de 41 km/h (ECMWF les 8 et 9). Orage : aucun modèle n'en prévoit. Au-delà de mercredi, ce sont des tendances.",
- "changes": "Toujours sec. Le vent de nord prévu le 4 disparaît (rafales 13 km/h contre 30). Les 6 et 7 deviennent nettement plus froids l'après-midi (5° au lieu de 9 à 11), le 8 un peu moins (8° au lieu de 4).",
+ "headline": "DEMAIN mercredi 2, <b>journée sèche et calme</b> : aucun modèle ne donne de pluie (0 % de risque), vent faible (rafales 13 km/h), froid le matin (2° jusqu'à 9h selon AROME et Météo-France) puis 11 à 12° l'après-midi. Ensuite <b>temps sec jusqu'au 8 décembre</b>, avec de fortes gelées les 7 et 8 (-3° le matin, 5 à 7° l'après-midi). Retour possible de précipitations les 9 et 10 (29 et 37 % de risque, jusqu'à 7 mm selon ECMWF le 9) par temps très froid. Ni orage ni vent fort.",
+ "agreement": "Mercredi 2 et jeudi 3, tous les modèles à 0,3 mm ou moins. Vendredi 4, ECMWF isolé à 3,5 mm ; samedi 5, ICON isolé à 5,4 mm. Du 6 au 8, tous les modèles à 0 mm. Le 9, ECMWF 7,4 et AIFS 3,6 mm, GFS sec. Vent : aucun modèle au-dessus de 38 km/h (GFS le 7). Orage : aucun modèle n'en prévoit. Au-delà de jeudi, ce sont des tendances.",
+ "changes": "Prévisions stables par rapport à hier soir. Le 8 un peu plus froid (5° au lieu de 8 l'après-midi) et le 9 un peu plus incertain côté précipitations (jusqu'à 7 mm dans les scénarios les plus humides).",
  "days": {
-  "2026-12-01": ["cloud", "Sec et calme", "Demain"],
-  "2026-12-02": ["cloud", "Sec", "Tendance"],
-  "2026-12-03": ["cloud", "Plutôt sec", "Tendance"],
-  "2026-12-04": ["cloud", "Plutôt sec, froid le matin", "Tendance"],
-  "2026-12-05": ["cloud", "Plutôt sec, froid le matin", "Tendance"],
-  "2026-12-06": ["cloud", "Sec, très froid", "Tendance"],
-  "2026-12-07": ["cloud", "Sec, très froid", "Tendance"],
-  "2026-12-08": ["cloud", "Plutôt sec, vent de nord", "Tendance"],
-  "2026-12-09": ["cloud", "Plutôt sec, vent de nord", "Tendance"]
+  "2026-12-02": ["cloud", "Sec et calme", "Demain"],
+  "2026-12-03": ["cloud", "Sec", "Tendance"],
+  "2026-12-04": ["cloud", "Plutôt sec", "Tendance"],
+  "2026-12-05": ["cloud", "Plutôt sec", "Tendance"],
+  "2026-12-06": ["cloud", "Sec, gelée le matin", "Tendance"],
+  "2026-12-07": ["cloud", "Sec, forte gelée", "Tendance"],
+  "2026-12-08": ["cloud", "Sec, forte gelée, très froid", "Tendance"],
+  "2026-12-09": ["cloud", "Précipitations possibles, très froid", "Tendance"],
+  "2026-12-10": ["cloud", "Précipitations possibles", "Tendance"]
  },
  "tips": [
-  "Sorties moto : demain mardi 1er et mercredi 2 sont de bonnes journées (secs, sans vent), mieux à partir de la fin de matinée à cause du froid ; journées les 6 et 7 très froides (5° maximum).",
-  "Jardin : pas d'arrosage nécessaire ; garder les protections antigel pour les plantes sensibles.",
-  "Linge : mardi 1er ou mercredi 2 en journée (séchage lent par ce froid).",
-  "Vêtements : gants et couches chaudes à moto, matinées entre 1 et 6°."
+  "Sorties moto : demain mercredi 2 et jeudi 3 sont de bonnes journées (secs, sans vent), à partir de la fin de matinée à cause du froid ; attention au givre le matin les 7 et 8.",
+  "Jardin : protéger les plantes sensibles et les robinets extérieurs du gel avant le week-end (-3° les 7 et 8) ; pas d'arrosage nécessaire.",
+  "Linge : mercredi 2 ou jeudi 3 en journée.",
+  "Vêtements : gants et couches chaudes à moto ; froid marqué la semaine prochaine (-3° le matin)."
  ]
 }
