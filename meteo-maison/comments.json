@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN mercredi 2, <b>journée sèche et calme</b> : aucun modèle ne donne de pluie (0 % de risque), vent faible (rafales 13 km/h), froid le matin (2° jusqu'à 9h selon AROME et Météo-France) puis 11 à 12° l'après-midi. Ensuite <b>temps sec jusqu'au 8 décembre</b>, avec de fortes gelées les 7 et 8 (-3° le matin, 5 à 7° l'après-midi). Retour possible de précipitations les 9 et 10 (29 et 37 % de risque, jusqu'à 7 mm selon ECMWF le 9) par temps très froid. Ni orage ni vent fort.",
- "agreement": "Mercredi 2 et jeudi 3, tous les modèles à 0,3 mm ou moins. Vendredi 4, ECMWF isolé à 3,5 mm ; samedi 5, ICON isolé à 5,4 mm. Du 6 au 8, tous les modèles à 0 mm. Le 9, ECMWF 7,4 et AIFS 3,6 mm, GFS sec. Vent : aucun modèle au-dessus de 38 km/h (GFS le 7). Orage : aucun modèle n'en prévoit. Au-delà de jeudi, ce sont des tendances.",
- "changes": "Prévisions stables par rapport à hier soir. Le 8 un peu plus froid (5° au lieu de 8 l'après-midi) et le 9 un peu plus incertain côté précipitations (jusqu'à 7 mm dans les scénarios les plus humides).",
+ "headline": "DEMAIN jeudi 3, <b>journée sèche et calme</b> : AROME, Météo-France et ECMWF ne donnent pas de pluie (12 % de risque dans les scénarios, surtout la nuit), vent quasi nul (rafales 10 km/h), 6° le matin et 12° l'après-midi. Ensuite <b>temps sec jusqu'au 8 décembre</b>, de plus en plus froid : journées à 3 à 5° les 7 et 8, gelée le 8 (-1°) et le 9 (-2°). Précipitations possibles à partir du 9 au soir et les 10 et 11 (22 à 32 % de risque, quelques millimètres au plus). Ni orage ni vent fort.",
+ "agreement": "Jeudi 3, tous les modèles à 0,9 mm ou moins (UKMO le plus humide). Du 4 au 8, tous les modèles quasi secs (au plus 1,0 mm pour ECMWF le 5). Le 9, ECMWF seul à 3,9 mm ; le 11, AIFS et GFS à 2 mm. Vent : aucun modèle au-dessus de 32 km/h. Orage : aucun modèle n'en prévoit. Au-delà de vendredi, ce sont des tendances.",
+ "changes": "Prévisions stables par rapport à hier soir.",
  "days": {
-  "2026-12-02": ["cloud", "Sec et calme", "Demain"],
-  "2026-12-03": ["cloud", "Sec", "Tendance"],
-  "2026-12-04": ["cloud", "Plutôt sec", "Tendance"],
-  "2026-12-05": ["cloud", "Plutôt sec", "Tendance"],
-  "2026-12-06": ["cloud", "Sec, gelée le matin", "Tendance"],
-  "2026-12-07": ["cloud", "Sec, forte gelée", "Tendance"],
-  "2026-12-08": ["cloud", "Sec, forte gelée, très froid", "Tendance"],
-  "2026-12-09": ["cloud", "Précipitations possibles, très froid", "Tendance"],
-  "2026-12-10": ["cloud", "Précipitations possibles", "Tendance"]
+  "2026-12-03": ["cloud", "Sec et calme", "Demain"],
+  "2026-12-04": ["cloud", "Sec et calme", "Tendance"],
+  "2026-12-05": ["cloud", "Sec, froid le matin", "Tendance"],
+  "2026-12-06": ["cloud", "Sec, gelée possible le matin", "Tendance"],
+  "2026-12-07": ["cloud", "Sec, très froid", "Tendance"],
+  "2026-12-08": ["cloud", "Sec, gelée, très froid", "Tendance"],
+  "2026-12-09": ["cloud", "Gelée, précipitations possibles le soir", "Tendance"],
+  "2026-12-10": ["cloud", "Précipitations possibles", "Tendance"],
+  "2026-12-11": ["cloud", "Précipitations possibles", "Tendance"]
  },
  "tips": [
-  "Sorties moto : demain mercredi 2 et jeudi 3 sont de bonnes journées (secs, sans vent), à partir de la fin de matinée à cause du froid ; attention au givre le matin les 7 et 8.",
-  "Jardin : protéger les plantes sensibles et les robinets extérieurs du gel avant le week-end (-3° les 7 et 8) ; pas d'arrosage nécessaire.",
-  "Linge : mercredi 2 ou jeudi 3 en journée.",
-  "Vêtements : gants et couches chaudes à moto ; froid marqué la semaine prochaine (-3° le matin)."
+  "Sorties moto : demain jeudi 3 et vendredi 4 sont de bonnes journées (secs, sans vent, jusqu'à 12°), à partir de la fin de matinée ; journées glaciales les 7 et 8, attention au givre le matin.",
+  "Jardin : protéger les plantes sensibles et les robinets extérieurs du gel à partir du week-end ; pas d'arrosage nécessaire.",
+  "Linge : jeudi 3 ou vendredi 4 en journée.",
+  "Vêtements : gants et couches chaudes à moto, froid marqué la semaine prochaine (3 à 5° l'après-midi les 7 et 8)."
  ]
 }
