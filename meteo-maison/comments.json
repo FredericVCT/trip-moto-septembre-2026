@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN jeudi 3, <b>journée sèche et calme</b> : AROME, Météo-France et ECMWF ne donnent pas de pluie (12 % de risque dans les scénarios, surtout la nuit), vent quasi nul (rafales 10 km/h), 6° le matin et 12° l'après-midi. Ensuite <b>temps sec jusqu'au 8 décembre</b>, de plus en plus froid : journées à 3 à 5° les 7 et 8, gelée le 8 (-1°) et le 9 (-2°). Précipitations possibles à partir du 9 au soir et les 10 et 11 (22 à 32 % de risque, quelques millimètres au plus). Ni orage ni vent fort.",
- "agreement": "Jeudi 3, tous les modèles à 0,9 mm ou moins (UKMO le plus humide). Du 4 au 8, tous les modèles quasi secs (au plus 1,0 mm pour ECMWF le 5). Le 9, ECMWF seul à 3,9 mm ; le 11, AIFS et GFS à 2 mm. Vent : aucun modèle au-dessus de 32 km/h. Orage : aucun modèle n'en prévoit. Au-delà de vendredi, ce sont des tendances.",
- "changes": "Prévisions stables par rapport à hier soir.",
+ "headline": "DEMAIN vendredi 4, <b>journée sèche et calme</b> : AROME, Météo-France et ECMWF ne donnent pas de pluie (0 % de risque dans les scénarios), vent quasi nul (rafales 11 km/h), 2° le matin et 11° l'après-midi. Ensuite <b>temps sec jusqu'au 8 décembre</b>, de plus en plus froid : gelée le 7 (-1°) et le 8 (-2°), après-midi à 4°. <b>Précipitations possibles du 9 au 11</b> (22 % le 9, surtout l'après-midi et le soir, 45 % le 10, 34 % le 11), faibles en médiane mais jusqu'à 5 mm dans les scénarios les plus humides. Froid vif ensuite : -3° le 11 et -5° le 12. Ni orage ni vent fort.",
+ "agreement": "Vendredi 4, tous les modèles secs. Du 5 au 8, tous les modèles quasi secs (au plus 0,3 mm pour UKMO le 5). Le 9, ECMWF à 5,5 mm et ICON à 1,5 mm, les autres secs. Le 10, gros écart : ICON à 15 mm, AIFS à 3,6 mm, ECMWF et GFS secs. Le 11, seul AIFS mouille (3,6 mm). Vent : aucun modèle au-dessus de 37 km/h (GFS le 9 au soir). Orage : aucun modèle n'en prévoit. Au-delà de samedi, ce sont des tendances.",
+ "changes": "Peu de changements depuis hier soir. Le risque de précipitations du 10 monte un peu (32 à 45 %) et le froid s'accentue en fin de période : le 11 perd 3° l'après-midi (7 à 4°) avec -3° le matin, et le 12 s'annonce glacial (-5 à 1°). Le 9 gagne au contraire 3° l'après-midi (4 à 7°).",
  "days": {
-  "2026-12-03": ["cloud", "Sec et calme", "Demain"],
-  "2026-12-04": ["cloud", "Sec et calme", "Tendance"],
-  "2026-12-05": ["cloud", "Sec, froid le matin", "Tendance"],
-  "2026-12-06": ["cloud", "Sec, gelée possible le matin", "Tendance"],
-  "2026-12-07": ["cloud", "Sec, très froid", "Tendance"],
+  "2026-12-04": ["cloud", "Sec et calme", "Demain"],
+  "2026-12-05": ["cloud", "Sec et calme", "Tendance"],
+  "2026-12-06": ["cloud", "Sec, froid le matin", "Tendance"],
+  "2026-12-07": ["cloud", "Sec, gelée, très froid", "Tendance"],
   "2026-12-08": ["cloud", "Sec, gelée, très froid", "Tendance"],
-  "2026-12-09": ["cloud", "Gelée, précipitations possibles le soir", "Tendance"],
-  "2026-12-10": ["cloud", "Précipitations possibles", "Tendance"],
-  "2026-12-11": ["cloud", "Précipitations possibles", "Tendance"]
+  "2026-12-09": ["cloud", "Précipitations possibles l'après-midi et le soir", "Tendance"],
+  "2026-12-10": ["cloud", "Précipitations possibles, gelée le matin", "Tendance"],
+  "2026-12-11": ["cloud", "Précipitations possibles, forte gelée", "Tendance"],
+  "2026-12-12": ["cloud", "Glacial, plutôt sec", "Tendance"]
  },
  "tips": [
-  "Sorties moto : demain jeudi 3 et vendredi 4 sont de bonnes journées (secs, sans vent, jusqu'à 12°), à partir de la fin de matinée ; journées glaciales les 7 et 8, attention au givre le matin.",
-  "Jardin : protéger les plantes sensibles et les robinets extérieurs du gel à partir du week-end ; pas d'arrosage nécessaire.",
-  "Linge : jeudi 3 ou vendredi 4 en journée.",
-  "Vêtements : gants et couches chaudes à moto, froid marqué la semaine prochaine (3 à 5° l'après-midi les 7 et 8)."
+  "Sorties moto : demain vendredi 4 et samedi 5 sont de bonnes journées (secs, sans vent, jusqu'à 11°), à partir de la fin de matinée ; journées glaciales du 7 au 12, attention au givre le matin.",
+  "Jardin : protéger les plantes sensibles et les robinets extérieurs du gel dès ce week-end ; pas d'arrosage nécessaire.",
+  "Linge : vendredi 4 ou samedi 5 en journée.",
+  "Vêtements : gants et couches chaudes à moto, froid marqué la semaine prochaine (4° l'après-midi les 7, 8 et 11)."
  ]
 }
