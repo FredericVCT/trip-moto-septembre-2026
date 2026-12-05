@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN samedi 5, <b>journée sèche et calme</b> : AROME, Météo-France et ECMWF ne donnent pas de pluie (1 % de risque dans les scénarios), vent faible (rafales 13 km/h), 2° le matin et 9° l'après-midi. Ensuite <b>temps sec jusqu'au 9</b>, froid : gelée le 7 (-1°), le 8 (-2°) et le 9 (-1°), après-midi à 3 à 5°. Le 9 au soir, petit risque de précipitations (21 % sur le créneau). <b>Retour d'un temps plus doux et humide du 10 au 13</b> : 49 % de risque les 10 et 11, environ un tiers les 12 et 13, cumuls faibles en médiane (1 mm au plus) mais jusqu'à 6 à 8 mm dans les scénarios les plus humides, avec 9 à 11° l'après-midi. Ni orage ni vent fort.",
- "agreement": "Samedi 5, tous les modèles secs (au plus 0,1 mm pour ECMWF). Du 6 au 9, tous les modèles secs. Le 10, ICON à 2,9 mm, ECMWF à 1,0 mm, AIFS et UKMO sous 0,5 mm, GFS sec. Le 11, ECMWF le plus humide (5,8 mm), AIFS 1,5 mm, ICON 0,7 mm, GFS sec. Les 12 et 13, tous sous 1 mm. Vent : aucun modèle au-dessus de 33 km/h (ICON les 10 et 11). Orage : aucun modèle n'en prévoit. Au-delà de dimanche, ce sont des tendances.",
- "changes": "Changement net en fin de période : la vague de froid annoncée hier pour le 11 et le 12 disparaît. Le 11 passe de 4 à 11° l'après-midi et de -3 à 7° le matin, le 12 de 1 à 9° (et de -5 à 6° le matin), le 10 gagne 3° (6 à 9°). Ce redoux s'accompagne d'un risque de précipitations en hausse le 12 (13 à 33 %). Rien ne change jusqu'au 9 : sec et froid.",
+ "headline": "DEMAIN dimanche 6, <b>journée sèche et calme</b> : AROME, Météo-France et ECMWF ne donnent pas de pluie (0 % de risque dans les scénarios), vent faible (rafales 12 km/h), 1° le matin et 8° l'après-midi. Encore sec et froid les 7 et 8 (gelée le 8, -1°). <b>Épisode pluvieux du 9 au soir au 11</b> : 38 % de risque le 9 (surtout le soir, 39 % sur le créneau), puis <b>pluie probable le 10 (67 %) et le 11 (70 %)</b>, 2 mm environ en médiane chaque jour, jusqu'à 8 ou 9 mm dans les scénarios les plus humides, avec un redoux à 11° l'après-midi. Le 11, vent de nord-ouest plus sensible (rafales 32 km/h en médiane, ECMWF seul à 50 km/h vers 2h). Retour au froid ensuite (4° le 12, -4° le matin du 14). Pas d'orage.",
+ "agreement": "Dimanche 6 et jusqu'au 8, tous les modèles secs. Le 9, ECMWF à 2,9 mm, les autres sous 1 mm. Le 10, ECMWF à 8,8 mm, UKMO 3,5 mm, AIFS 1,4 mm, ICON et GFS secs. Le 11, tous les modèles mouillent : AIFS 8,8 mm, ECMWF 3,5 mm, UKMO 3,2 mm, ICON 1,8 mm, GFS 1,5 mm. Du 12 au 14, tous quasi secs. Vent : ECMWF 50 km/h la nuit du 11 et 41 km/h le 12, ICON 39 km/h le 11, les autres sous 25 km/h. Orage : aucun modèle n'en prévoit. Au-delà de lundi, ce sont des tendances.",
+ "changes": "L'épisode pluvieux se précise : le risque monte le 11 (49 à 70 %) et le 9 (18 à 38 %, surtout le soir), le 10 passe aussi au-dessus de 50 % (67 %). Le redoux est plus court qu'annoncé hier : le 12 retombe à 4° l'après-midi (9° hier). Le vent se renforce un peu le 11 sans atteindre le seuil du vent fort en médiane.",
  "days": {
-  "2026-12-05": ["cloud", "Sec et calme", "Demain"],
-  "2026-12-06": ["cloud", "Sec et calme", "Tendance"],
-  "2026-12-07": ["cloud", "Sec, gelée le matin", "Tendance"],
-  "2026-12-08": ["cloud", "Sec, gelée, très froid", "Tendance"],
+  "2026-12-06": ["cloud", "Sec et calme", "Demain"],
+  "2026-12-07": ["cloud", "Sec, froid", "Tendance"],
+  "2026-12-08": ["cloud", "Sec, gelée le matin", "Tendance"],
   "2026-12-09": ["cloud", "Gelée le matin, précipitations possibles le soir", "Tendance"],
-  "2026-12-10": ["cloud", "Précipitations possibles, plus doux", "Tendance"],
-  "2026-12-11": ["cloud", "Précipitations possibles, doux", "Tendance"],
-  "2026-12-12": ["cloud", "Précipitations possibles", "Tendance"],
-  "2026-12-13": ["cloud", "Précipitations possibles", "Tendance"]
+  "2026-12-10": ["rain", "Pluie probable, doux", "Pluie"],
+  "2026-12-11": ["rain", "Pluie probable, vent de nord-ouest", "Pluie"],
+  "2026-12-12": ["cloud", "Plutôt sec, froid", "Tendance"],
+  "2026-12-13": ["cloud", "Précipitations possibles", "Tendance"],
+  "2026-12-14": ["cloud", "Forte gelée le matin", "Tendance"]
  },
  "tips": [
-  "Sorties moto : demain samedi 5 et dimanche 6 restent secs et calmes (jusqu'à 9° et 7°), mieux en début d'après-midi ; du 7 au 9, matinées en gelée, attention au givre.",
-  "Jardin : protéger les plantes sensibles et les robinets extérieurs du gel jusqu'au 9 ; pas d'arrosage nécessaire.",
-  "Linge : samedi 5 ou dimanche 6 en journée, avant le retour de l'humidité le 10.",
-  "Vêtements : gants et couches chaudes à moto jusqu'au 9 (3 à 5° l'après-midi les 7 à 9), un peu moins froid ensuite."
+  "Sorties moto : demain dimanche 6 est la meilleure journée (sec, calme, jusqu'à 8°), en début d'après-midi ; les 7 et 8 restent secs mais froids, attention au givre le matin ; éviter les 10 et 11 (pluie probable, vent de nord-ouest le 11).",
+  "Jardin : protéger les plantes sensibles et les robinets extérieurs du gel, surtout le 8 et à partir du 12 ; pas d'arrosage nécessaire.",
+  "Linge : dimanche 6 en journée, ou lundi 7 au sec si possible ; rentrer avant le 9 au soir.",
+  "Vêtements : gants et couches chaudes à moto, équipement de pluie si vous roulez du 9 au soir au 11."
  ]
 }

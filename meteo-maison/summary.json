@@ -1,14 +1,14 @@
 {
- "issued": "04/12/2026 19:07",
+ "issued": "05/12/2026 19:07",
  "rows": [
   {
-   "day": "2026-12-05",
-   "p1": 1,
+   "day": "2026-12-06",
+   "p1": 0,
    "med": 0.0,
-   "p90": 0.3,
+   "p90": 0.0,
    "bl": {
-    "nuit": 1,
-    "matin": 2,
+    "nuit": 0,
+    "matin": 0,
     "après-midi": 0,
     "soir": 0
    },
@@ -21,47 +21,8 @@
     "GFS 0,0",
     "UKMO 0,0"
    ],
-   "tmin": 2,
-   "tmax": 9,
-   "gust": 17,
-   "n": 173,
-   "storm": 0,
-   "tsm": [],
-   "cape": 20,
-   "gmed": 13,
-   "w60": 0,
-   "w80": 0,
-   "wdet": [
-    "AROME 9 (15h)",
-    "Météo-France 9 (15h)",
-    "ECMWF 17 (23h)",
-    "ICON 10 (16h)",
-    "GFS 16 (16h)",
-    "UKMO 13 (21h)"
-   ],
-   "wdir": "NE"
-  },
-  {
-   "day": "2026-12-06",
-   "p1": 0,
-   "med": 0.0,
-   "p90": 0.1,
-   "bl": {
-    "nuit": 0,
-    "matin": 0,
-    "après-midi": 0,
-    "soir": 0
-   },
-   "det": [
-    "Météo-France 0,0",
-    "ECMWF 0,1",
-    "AIFS 0,0",
-    "ICON 0,0",
-    "GFS 0,0",
-    "UKMO 0,0"
-   ],
    "tmin": 1,
-   "tmax": 7,
+   "tmax": 8,
    "gust": 16,
    "n": 173,
    "storm": 0,
@@ -71,12 +32,12 @@
    "w60": 0,
    "w80": 0,
    "wdet": [
-    "AROME 10 (13h)",
-    "Météo-France 10 (13h)",
-    "ECMWF 16 (0h)",
-    "ICON 10 (15h)",
+    "AROME 13 (17h)",
+    "Météo-France 13 (17h)",
+    "ECMWF 16 (3h)",
+    "ICON 12 (17h)",
     "GFS 6 (15h)",
-    "UKMO 11 (0h)"
+    "UKMO 10 (15h)"
    ],
    "wdir": "NE"
   },
@@ -93,13 +54,13 @@
    },
    "det": [
     "Météo-France 0,0",
-    "ECMWF 0,0",
+    "ECMWF -0,1",
     "AIFS 0,0",
     "ICON 0,0",
     "GFS 0,0",
     "UKMO 0,0"
    ],
-   "tmin": -1,
+   "tmin": 0,
    "tmax": 5,
    "gust": 12,
    "n": 173,
@@ -110,13 +71,14 @@
    "w60": 0,
    "w80": 0,
    "wdet": [
-    "Météo-France 13 (8h)",
+    "AROME 10 (10h)",
+    "Météo-France 10 (10h)",
     "ECMWF 12 (4h)",
-    "ICON 7 (0h)",
-    "GFS 6 (14h)",
-    "UKMO 8 (2h)"
+    "ICON 5 (2h)",
+    "GFS 4 (14h)",
+    "UKMO 9 (0h)"
    ],
-   "wdir": "E"
+   "wdir": "SE"
   },
   {
    "day": "2026-12-08",
@@ -130,43 +92,7 @@
     "soir": 0
    },
    "det": [
-    "ECMWF 0,0",
-    "AIFS 0,0",
-    "ICON 0,0",
-    "GFS 0,0",
-    "UKMO 0,0"
-   ],
-   "tmin": -2,
-   "tmax": 3,
-   "gust": 15,
-   "n": 173,
-   "storm": 0,
-   "tsm": [],
-   "cape": 0,
-   "gmed": 8,
-   "w60": 0,
-   "w80": 0,
-   "wdet": [
-    "Météo-France 11 (14h)",
-    "ECMWF 15 (4h)",
-    "ICON 5 (13h)",
-    "GFS 3 (15h)",
-    "UKMO 10 (16h)"
-   ],
-   "wdir": "E"
-  },
-  {
-   "day": "2026-12-09",
-   "p1": 18,
-   "med": 0.0,
-   "p90": 2.6,
-   "bl": {
-    "nuit": 1,
-    "matin": 4,
-    "après-midi": 14,
-    "soir": 21
-   },
-   "det": [
+    "Météo-France 0,0",
     "ECMWF 0,0",
     "AIFS 0,0",
     "ICON 0,0",
@@ -174,164 +100,238 @@
     "UKMO 0,0"
    ],
    "tmin": -1,
+   "tmax": 4,
+   "gust": 13,
+   "n": 173,
+   "storm": 0,
+   "tsm": [],
+   "cape": 0,
+   "gmed": 7,
+   "w60": 0,
+   "w80": 0,
+   "wdet": [
+    "Météo-France 11 (14h)",
+    "ECMWF 13 (16h)",
+    "ICON 5 (19h)",
+    "GFS 7 (15h)",
+    "UKMO 12 (16h)"
+   ],
+   "wdir": "O"
+  },
+  {
+   "day": "2026-12-09",
+   "p1": 38,
+   "med": 0.5,
+   "p90": 4.4,
+   "bl": {
+    "nuit": 1,
+    "matin": 11,
+    "après-midi": 27,
+    "soir": 39
+   },
+   "det": [
+    "ECMWF 2,9",
+    "AIFS 0,1",
+    "ICON 0,6",
+    "GFS 0,0",
+    "UKMO 0,2"
+   ],
+   "tmin": -2,
    "tmax": 5,
    "gust": 26,
    "n": 173,
    "storm": 0,
    "tsm": [],
-   "cape": 0,
-   "gmed": 17,
+   "cape": 10,
+   "gmed": 15,
    "w60": 0,
    "w80": 0,
    "wdet": [
+    "Météo-France 10 (10h)",
     "ECMWF 26 (22h)",
-    "ICON 6 (23h)",
-    "GFS 19 (16h)",
-    "UKMO 11 (13h)"
+    "ICON 9 (16h)",
+    "GFS 13 (16h)",
+    "UKMO 10 (22h)"
    ],
-   "wdir": "NO"
+   "wdir": "E"
   },
   {
    "day": "2026-12-10",
-   "p1": 49,
-   "med": 0.9,
-   "p90": 8.2,
+   "p1": 67,
+   "med": 1.9,
+   "p90": 8.6,
    "bl": {
-    "nuit": 27,
-    "matin": 27,
-    "après-midi": 32,
-    "soir": 39
+    "nuit": 40,
+    "matin": 36,
+    "après-midi": 36,
+    "soir": 47
    },
    "det": [
-    "ECMWF 1,0",
-    "AIFS 0,5",
-    "ICON 2,9",
+    "ECMWF 8,8",
+    "AIFS 1,4",
+    "ICON 0,0",
     "GFS 0,0",
-    "UKMO 0,4"
+    "UKMO 3,5"
    ],
-   "tmin": 4,
-   "tmax": 9,
-   "gust": 21,
+   "tmin": 5,
+   "tmax": 11,
+   "gust": 39,
    "n": 173,
    "storm": 0,
    "tsm": [],
    "cape": 20,
-   "gmed": 23,
+   "gmed": 24,
    "w60": 0,
    "w80": 0,
    "wdet": [
-    "ECMWF 21 (10h)",
-    "ICON 33 (23h)",
-    "GFS 26 (15h)",
-    "UKMO 16 (23h)"
+    "ECMWF 39 (19h)",
+    "ICON 13 (16h)",
+    "GFS 20 (19h)",
+    "UKMO 13 (7h)"
    ],
-   "wdir": "NO"
+   "wdir": "O"
   },
   {
    "day": "2026-12-11",
-   "p1": 49,
-   "med": 1.0,
-   "p90": 5.8,
+   "p1": 70,
+   "med": 2.3,
+   "p90": 8.2,
    "bl": {
-    "nuit": 37,
-    "matin": 32,
-    "après-midi": 29,
-    "soir": 18
+    "nuit": 51,
+    "matin": 49,
+    "après-midi": 36,
+    "soir": 32
    },
    "det": [
-    "ECMWF 5,8",
-    "AIFS 1,5",
-    "ICON 0,7",
-    "GFS 0,0"
+    "ECMWF 3,5",
+    "AIFS 8,8",
+    "ICON 1,8",
+    "GFS 1,5",
+    "UKMO 3,2"
    ],
-   "tmin": 7,
+   "tmin": 4,
    "tmax": 11,
-   "gust": 32,
+   "gust": 50,
    "n": 173,
    "storm": 0,
    "tsm": [],
-   "cape": 20,
-   "gmed": 22,
-   "w60": 0,
+   "cape": 50,
+   "gmed": 32,
+   "w60": 1,
    "w80": 0,
    "wdet": [
-    "ECMWF 32 (16h)",
-    "ICON 33 (1h)",
-    "GFS 9 (13h)",
-    "UKMO 18 (1h)"
+    "ECMWF 50 (2h)",
+    "ICON 39 (16h)",
+    "GFS 14 (0h)",
+    "UKMO 17 (23h)"
    ],
    "wdir": "NO"
   },
   {
    "day": "2026-12-12",
-   "p1": 33,
-   "med": 0.3,
-   "p90": 3.8,
+   "p1": 25,
+   "med": 0.1,
+   "p90": 4.3,
    "bl": {
-    "nuit": 20,
-    "matin": 17,
-    "après-midi": 18,
-    "soir": 18
+    "nuit": 18,
+    "matin": 13,
+    "après-midi": 12,
+    "soir": 15
    },
    "det": [
-    "ECMWF 0,2",
-    "AIFS 0,9",
+    "ECMWF 0,0",
+    "AIFS 0,6",
+    "ICON 0,0",
     "GFS 0,0"
    ],
-   "tmin": 6,
-   "tmax": 9,
-   "gust": 16,
-   "n": 133,
+   "tmin": 1,
+   "tmax": 4,
+   "gust": 41,
+   "n": 173,
    "storm": 0,
    "tsm": [],
-   "cape": 10,
-   "gmed": 24,
+   "cape": 0,
+   "gmed": 30,
    "w60": 0,
    "w80": 0,
    "wdet": [
-    "ECMWF 16 (19h)",
-    "ICON 20 (1h)",
-    "GFS 19 (16h)"
+    "ECMWF 41 (14h)",
+    "ICON 30 (16h)",
+    "GFS 21 (19h)",
+    "UKMO 19 (1h)"
    ],
-   "wdir": "NO"
+   "wdir": "N"
   },
   {
    "day": "2026-12-13",
    "p1": 37,
-   "med": 0.3,
-   "p90": 6.6,
+   "med": 0.2,
+   "p90": 7.0,
    "bl": {
-    "nuit": 19,
+    "nuit": 15,
     "matin": 20,
     "après-midi": 26,
-    "soir": 22
+    "soir": 20
    },
    "det": [
     "ECMWF 0,0",
     "AIFS 0,0",
     "GFS 0,0"
    ],
-   "tmin": 3,
-   "tmax": 8,
-   "gust": 19,
+   "tmin": -1,
+   "tmax": 6,
+   "gust": 28,
    "n": 133,
    "storm": 0,
    "tsm": [],
    "cape": 0,
-   "gmed": 23,
+   "gmed": 26,
    "w60": 0,
    "w80": 0,
    "wdet": [
-    "ECMWF 19 (14h)",
-    "GFS 32 (10h)"
+    "ECMWF 28 (0h)",
+    "ICON 14 (1h)",
+    "GFS 24 (4h)"
    ],
-   "wdir": "E"
+   "wdir": "N"
+  },
+  {
+   "day": "2026-12-14",
+   "p1": 29,
+   "med": 0.1,
+   "p90": 3.7,
+   "bl": {
+    "nuit": 19,
+    "matin": 17,
+    "après-midi": 17,
+    "soir": 16
+   },
+   "det": [
+    "ECMWF 0,0",
+    "AIFS 0,0",
+    "GFS 0,0"
+   ],
+   "tmin": -4,
+   "tmax": 6,
+   "gust": 25,
+   "n": 133,
+   "storm": 0,
+   "tsm": [],
+   "cape": 0,
+   "gmed": 24,
+   "w60": 1,
+   "w80": 0,
+   "wdet": [
+    "ECMWF 25 (0h)",
+    "GFS 10 (13h)"
+   ],
+   "wdir": "NE"
   }
  ],
- "prev_issued": "03/12/2026 19:08",
+ "prev_issued": "04/12/2026 19:07",
  "changes": [
-  "2026-12-10 : T max 6 → 9°",
-  "2026-12-11 : T max 4 → 11°",
-  "2026-12-12 : risque 13 % → 33 % ; T max 1 → 9°"
+  "2026-12-09 : risque 18 % → 38 %",
+  "2026-12-11 : risque 49 % → 70 %",
+  "2026-12-12 : T max 9 → 4°"
  ]
 }
