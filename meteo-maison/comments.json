@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN mercredi 9, <b>journée sèche puis précipitations possibles le soir</b> : 29 % de risque sur la journée, mais 37 % sur le créneau 18-24h ; AROME et Météo-France donnent 1,4 mm, ECMWF 0,5 mm. Vent faible (rafales 16 km/h), 1° le matin et 6° l'après-midi. <b>Pluie quasi certaine le 10 (96 %)</b>, surtout l'après-midi et le soir (98 % sur le créneau 18-24h), environ 4 mm en médiane et jusqu'à 8 ou 9 mm, avec un vent d'ouest sensible le soir (rafales 37 km/h en médiane, GFS 47 km/h vers 22h). Encore de la pluie la nuit du 10 au 11 (70 % sur la journée du 11). Accalmie le 12, puis <b>nouvel épisode pluvieux probable le 13 (69 %)</b>. Temps doux, 9 à 12° l'après-midi. Pas d'orage.",
- "agreement": "Demain 9, AROME, Météo-France et UKMO autour de 1,4 à 1,5 mm, ECMWF et AIFS sous 1 mm, ICON et GFS secs. Le 10, tous mouillent : ECMWF 9,6 mm, Météo-France 6,5 mm, UKMO 4,9 mm, AIFS 4,7 mm, GFS 2,1 mm, ICON 1,5 mm. Le 11, entre 0,1 mm (ICON) et 2,7 mm (AIFS). Le 13, ECMWF 5,0 mm, GFS 3,6 mm, ICON 2,1 mm. Le 14, ICON isolé à 15 mm. Vent : GFS 47 km/h le 10 vers 22h et 42 km/h le 11 vers minuit, ECMWF 40 km/h le 14 ; aucun modèle à 50 km/h. Orage : aucun modèle n'en prévoit. Au-delà de jeudi, ce sont des tendances.",
- "changes": "Le 10 se confirme comme la journée la plus pluvieuse (82 à 96 %). Le 13 devient plus pluvieux (47 à 69 %) et plus doux (7 à 11° l'après-midi), le 16 aussi plus doux (6 à 11°). Pas de changement notable pour le vent.",
+ "headline": "DEMAIN jeudi 10, <b>journée pluvieuse</b> : pluie quasi certaine (99 %), sur toute la journée et surtout le soir (100 % sur le créneau 18-24h). AROME donne 2,6 mm, Météo-France 2,8 mm, ECMWF 5,0 mm ; environ 4 mm en médiane, jusqu'à 7 mm. <b>Vent d'ouest sensible le soir et la nuit</b> : rafales 38 km/h en médiane, AROME 35 km/h vers 21h, GFS 45 km/h vers 22h, puis AROME et Météo-France 44 km/h vers 2h dans la nuit du 10 au 11. Doux, 6 à 11°. Pluie encore probable la nuit du 10 au 11 (63 % sur le 11), puis temps changeant et doux avec <b>pluie probable le 13 (73 %)</b>. Nouvel épisode plus marqué en tendance les 17 et 18 (60 et 75 %). Pas d'orage, pas de vent fort.",
+ "agreement": "Demain 10, tous les modèles mouillent : UKMO 5,5 mm, ECMWF 5,0 mm, ICON 3,9 mm, AIFS 3,8 mm, Météo-France 2,8 mm, AROME 2,6 mm, GFS 1,6 mm. Le 11, peu de pluie en journée (au plus 2,1 mm pour AIFS). Le 12, tous entre 0,5 et 1,8 mm. Le 13, UKMO 7,3 mm, ECMWF 3,8 mm, AIFS 2,7 mm, ICON et GFS sous 1 mm. Le 14, UKMO isolé à 9,8 mm. Le 17, ECMWF 10,6 mm et GFS 6,6 mm. Vent : GFS 45 km/h le 10 vers 22h, AROME et Météo-France 44 km/h le 11 vers 2h, ECMWF 40 km/h le 14 ; aucun modèle à 50 km/h. Orage : aucun modèle n'en prévoit. Au-delà de vendredi, ce sont des tendances.",
+ "changes": "Le 10 reste très pluvieux (96 à 99 %). Le 12 devient plus incertain (21 à 46 %), tous les modèles donnant un peu de pluie. Rafraîchissement en fin de période : le 16 perd 3° (11 à 8° l'après-midi) et le 17 perd 6° (12 à 6°). Le vent reste sous le seuil du vent fort.",
  "days": {
-  "2026-12-09": ["cloud", "Précipitations possibles le soir", "Demain"],
-  "2026-12-10": ["rain", "Pluvieux, vent d'ouest le soir", "Pluie"],
-  "2026-12-11": ["rain", "Pluie probable la nuit, doux", "Pluie"],
+  "2026-12-10": ["rain", "Pluvieux, vent d'ouest le soir", "Demain"],
+  "2026-12-11": ["rain", "Pluie probable la nuit, vent d'ouest", "Pluie"],
   "2026-12-12": ["cloud", "Précipitations possibles, doux", "Tendance"],
   "2026-12-13": ["rain", "Pluie probable, doux", "Pluie"],
-  "2026-12-14": ["cloud", "Précipitations possibles", "Tendance"],
+  "2026-12-14": ["cloud", "Précipitations possibles, doux", "Tendance"],
   "2026-12-15": ["cloud", "Plutôt sec, doux", "Tendance"],
-  "2026-12-16": ["cloud", "Plutôt sec, doux", "Tendance"],
-  "2026-12-17": ["rain", "Pluie probable", "Pluie"]
+  "2026-12-16": ["cloud", "Plutôt sec, plus frais", "Tendance"],
+  "2026-12-17": ["rain", "Pluie probable, frais", "Pluie"],
+  "2026-12-18": ["rain", "Pluie probable", "Pluie"]
  },
  "tips": [
-  "Sorties moto : demain mercredi 9 en journée, avant la pluie du soir (6° l'après-midi, sans vent) ; éviter le 10 (pluie forte l'après-midi et le soir, vent d'ouest) ; le 12 et les 15 et 16 sont les prochaines fenêtres plutôt sèches.",
-  "Jardin : pas d'arrosage nécessaire ; vérifier gouttières et évacuations avant le 10.",
-  "Linge : demain mercredi 9 en journée seulement, à rentrer avant 18h.",
-  "Vêtements : équipement de pluie complet si vous roulez le 10 ou le 13, gants chauds demain matin (1°)."
+  "Sorties moto : éviter demain jeudi 10 (pluie toute la journée, vent d'ouest le soir) et la nuit suivante ; les 15 et 16 sont les meilleures fenêtres sèches de la semaine prochaine.",
+  "Jardin : pas d'arrosage nécessaire ; vérifier gouttières et évacuations, rentrer ou fixer les objets légers pour la soirée et la nuit (rafales jusqu'à 45 km/h).",
+  "Linge : pas de séchage dehors demain ; prochaine fenêtre le 15 ou le 16.",
+  "Vêtements : équipement de pluie complet si vous devez rouler demain ou le 13."
  ]
 }
