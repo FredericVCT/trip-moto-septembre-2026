@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN vendredi 11, <b>pluie la nuit puis accalmie</b> : 83 % de risque sur la journée, mais la pluie tombe surtout entre minuit et 6h (87 % sur le créneau), le reste de la journée est quasi sec (15 % le matin, 3 % l'après-midi). AROME et Météo-France donnent 0,8 mm, ECMWF 1,2 mm. Vent d'ouest sensible en début de nuit (AROME 44 km/h et ECMWF 41 km/h vers minuit-1h, 36 km/h en médiane), puis il faiblit. Doux, 7 à 10°. Le 12, précipitations possibles le soir (34 % sur le créneau). <b>Pluie probable le 13 (88 %)</b>, puis sec et doux du 14 au 16. <b>Nouvel épisode pluvieux et venteux en tendance du 17 au 19</b> (63 à 83 %), avec des rafales de sud-ouest jusqu'à 56 km/h pour ECMWF le 19 vers 18h (46 km/h en médiane, 16 % des scénarios à 60 km/h ou plus). Pas d'orage.",
- "agreement": "Demain 11, tous les modèles entre 0,5 mm (ICON) et 2,0 mm (UKMO). Le 12, tous sous 1,1 mm. Le 13, GFS 6,7 mm, UKMO 5,3 mm, ECMWF 3,6 mm, AIFS 2,5 mm, mais Météo-France et ICON quasi secs. Du 14 au 16, tous secs ou presque (UKMO 1,2 mm le 14). Le 18, AIFS isolé à 25,5 mm contre 4,4 mm pour ECMWF et 0 pour GFS ; le 19, AIFS 14,8 mm et ECMWF 10,8 mm. Vent : AROME 44 km/h la nuit du 11, ECMWF 40 km/h le 14, 45 km/h le 18 et 56 km/h le 19 ; GFS 44 km/h le 17. Orage : aucun modèle n'en prévoit. Au-delà de samedi, ce sont des tendances.",
- "changes": "La pluie de la nuit prochaine se renforce en probabilité (63 à 83 % sur le 11), mais elle reste concentrée sur la nuit. Le 14 devient plutôt sec (39 à 18 %). Températures en hausse pour les 16 et 17 (12 et 9° l'après-midi au lieu de 8 et 6°). Nouveau : du vent assez fort de sud-ouest apparaît en tendance les 18 et 19.",
+ "headline": "DEMAIN samedi 12, <b>journée plutôt sèche</b> : AROME et Météo-France ne donnent pas de pluie, ECMWF 0,7 mm (14 % de risque dans les scénarios), mais quelques gouttes possibles le soir (24 % sur le créneau 18-24h). Vent faible (rafales 15 km/h), doux, 7 à 10°. <b>Pluie probable le 13 (78 %)</b>, surtout la nuit et le matin, environ 2 mm en médiane. Puis <b>sec et doux du 14 au 16</b> (jusqu'à 12° l'après-midi). <b>Nouvel épisode pluvieux en tendance du 17 au 20</b> (60 à 80 %), plus copieux les 19 et 20 (5 à 6 mm en médiane, jusqu'à 17 ou 18 mm), avec du vent de sud-ouest : rafales 44 km/h en médiane le 19, ECMWF 52 km/h le 20 vers 23h. Pas d'orage.",
+ "agreement": "Demain 12, AROME, Météo-France et GFS secs, ECMWF 0,7 mm, les autres sous 0,5 mm. Le 13, tous mouillent : UKMO 6,5 mm, Météo-France 4,1 mm, GFS 3,2 mm, AIFS et ICON 2,3 mm, ECMWF 0,8 mm. Du 14 au 16, tous secs ou presque (ECMWF 1,7 mm le 14). Le 17, tous entre 0,8 et 1,5 mm. Les 19 et 20, ECMWF (8,6 puis 13,9 mm) et AIFS (7,7 puis 11,4 mm) mouillent nettement, GFS reste sec. Vent : ECMWF 45 km/h le 19 vers 14h et 52 km/h le 20 vers 23h, GFS 33 km/h le 17. Orage : aucun modèle n'en prévoit. Au-delà de dimanche, ce sont des tendances.",
+ "changes": "Prévisions stables par rapport à hier soir.",
  "days": {
-  "2026-12-11": ["rain", "Pluie la nuit, accalmie ensuite", "Demain"],
-  "2026-12-12": ["cloud", "Précipitations possibles le soir", "Tendance"],
+  "2026-12-12": ["cloud", "Plutôt sec, quelques gouttes le soir", "Demain"],
   "2026-12-13": ["rain", "Pluie probable, doux", "Pluie"],
   "2026-12-14": ["cloud", "Plutôt sec, doux", "Tendance"],
   "2026-12-15": ["cloud", "Sec, doux", "Tendance"],
-  "2026-12-16": ["cloud", "Plutôt sec, doux", "Tendance"],
+  "2026-12-16": ["cloud", "Sec, doux", "Tendance"],
   "2026-12-17": ["rain", "Pluie probable", "Pluie"],
-  "2026-12-18": ["rain", "Pluie probable, vent de sud-ouest", "Pluie"],
-  "2026-12-19": ["rain", "Pluie probable, venteux", "Pluie"]
+  "2026-12-18": ["rain", "Pluie probable", "Pluie"],
+  "2026-12-19": ["rain", "Pluie probable, vent de sud-ouest", "Pluie"],
+  "2026-12-20": ["rain", "Pluie probable, venteux", "Pluie"]
  },
  "tips": [
-  "Sorties moto : demain vendredi 11 à partir de la fin de matinée, une fois la pluie de la nuit passée (routes encore mouillées le matin) ; du 14 au 16, meilleures journées sèches et douces ; éviter le 13 et la fin de semaine prochaine.",
-  "Jardin : pas d'arrosage nécessaire ; fixer ou rentrer les objets légers en vue des 18 et 19 si la tendance se confirme.",
-  "Linge : vendredi 11 l'après-midi ou du 14 au 16.",
-  "Vêtements : équipement de pluie si vous roulez tôt demain matin ou le 13."
+  "Sorties moto : demain samedi 12 en journée (sec, sans vent, 10° l'après-midi) ; du 14 au 16, les meilleures journées sèches et douces ; éviter le 13 et la fin de semaine prochaine.",
+  "Jardin : pas d'arrosage nécessaire ; profiter du 14 au 16 pour les travaux extérieurs et fixer les objets légers avant les 19 et 20.",
+  "Linge : samedi 12 en journée, à rentrer en fin d'après-midi, ou du 14 au 16.",
+  "Vêtements : équipement de pluie si vous roulez le 13 ou à partir du 17."
  ]
 }
