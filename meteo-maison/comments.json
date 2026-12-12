@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN samedi 12, <b>journée plutôt sèche</b> : AROME et Météo-France ne donnent pas de pluie, ECMWF 0,7 mm (14 % de risque dans les scénarios), mais quelques gouttes possibles le soir (24 % sur le créneau 18-24h). Vent faible (rafales 15 km/h), doux, 7 à 10°. <b>Pluie probable le 13 (78 %)</b>, surtout la nuit et le matin, environ 2 mm en médiane. Puis <b>sec et doux du 14 au 16</b> (jusqu'à 12° l'après-midi). <b>Nouvel épisode pluvieux en tendance du 17 au 20</b> (60 à 80 %), plus copieux les 19 et 20 (5 à 6 mm en médiane, jusqu'à 17 ou 18 mm), avec du vent de sud-ouest : rafales 44 km/h en médiane le 19, ECMWF 52 km/h le 20 vers 23h. Pas d'orage.",
- "agreement": "Demain 12, AROME, Météo-France et GFS secs, ECMWF 0,7 mm, les autres sous 0,5 mm. Le 13, tous mouillent : UKMO 6,5 mm, Météo-France 4,1 mm, GFS 3,2 mm, AIFS et ICON 2,3 mm, ECMWF 0,8 mm. Du 14 au 16, tous secs ou presque (ECMWF 1,7 mm le 14). Le 17, tous entre 0,8 et 1,5 mm. Les 19 et 20, ECMWF (8,6 puis 13,9 mm) et AIFS (7,7 puis 11,4 mm) mouillent nettement, GFS reste sec. Vent : ECMWF 45 km/h le 19 vers 14h et 52 km/h le 20 vers 23h, GFS 33 km/h le 17. Orage : aucun modèle n'en prévoit. Au-delà de dimanche, ce sont des tendances.",
- "changes": "Prévisions stables par rapport à hier soir.",
+ "headline": "DEMAIN dimanche 13, <b>pluie surtout la nuit et en début de matinée</b> : 82 % de risque sur la journée, 80 % entre minuit et 6h, puis 39 % le matin et 25 % l'après-midi. AROME et Météo-France donnent 4,8 mm, ECMWF 2,3 mm ; environ 2 mm en médiane. Vent faible (rafales 19 km/h), doux, 7 à 11°. Ensuite <b>sec et doux du 14 au 16</b> (jusqu'à 13° le 15). <b>Épisode pluvieux marqué du 17 au 21</b>, le plus fort le 19 (97 %, environ 11 mm en médiane, jusqu'à 23 mm) et le 20 (97 %). Vent assez fort les 18 et 19 (d'est le 18, de sud-ouest le 19) : 38 à 46 km/h en médiane, UKMO 54 km/h le 18 vers 19h et ICON 51 km/h le 19 vers 19h. Pas d'orage.",
+ "agreement": "Demain 13, tous les modèles mouillent : AROME et Météo-France 4,8 mm, UKMO 3,0 mm, AIFS 2,7 mm, ECMWF 2,3 mm, GFS 1,9 mm, ICON 1,8 mm. Du 14 au 16, tous secs ou presque (ECMWF 1,9 mm le 14). Le 17, ECMWF 8,0 mm et UKMO 7,5 mm. Le 18, UKMO isolé à 25,4 mm, les autres entre 3,6 et 7,8 mm. Le 19, tous nettement : GFS 23,7 mm, AIFS 14,2 mm, ICON 10,3 mm, ECMWF 9,2 mm. Vent : UKMO 54 km/h le 18, ICON 51 km/h le 19, GFS 45 km/h le 19 ; ECMWF reste sous 40 km/h. Orage : aucun modèle n'en prévoit. Au-delà de lundi, ce sont des tendances.",
+ "changes": "L'épisode de la fin de semaine prochaine se renforce : le 19 passe de 75 à 97 % avec un cumul médian presque doublé (6 à 11,5 mm), le 18 aussi plus arrosé (4,3 à 7,6 mm en médiane). Pas de changement pour demain ni pour l'accalmie du 14 au 16.",
  "days": {
-  "2026-12-12": ["cloud", "Plutôt sec, quelques gouttes le soir", "Demain"],
-  "2026-12-13": ["rain", "Pluie probable, doux", "Pluie"],
+  "2026-12-13": ["rain", "Pluie la nuit et le matin", "Demain"],
   "2026-12-14": ["cloud", "Plutôt sec, doux", "Tendance"],
   "2026-12-15": ["cloud", "Sec, doux", "Tendance"],
   "2026-12-16": ["cloud", "Sec, doux", "Tendance"],
   "2026-12-17": ["rain", "Pluie probable", "Pluie"],
-  "2026-12-18": ["rain", "Pluie probable", "Pluie"],
-  "2026-12-19": ["rain", "Pluie probable, vent de sud-ouest", "Pluie"],
-  "2026-12-20": ["rain", "Pluie probable, venteux", "Pluie"]
+  "2026-12-18": ["rain", "Pluie probable, venteux le soir", "Pluie"],
+  "2026-12-19": ["rain", "Pluvieux, venteux", "Pluie"],
+  "2026-12-20": ["rain", "Pluvieux", "Pluie"],
+  "2026-12-21": ["rain", "Pluie probable", "Pluie"]
  },
  "tips": [
-  "Sorties moto : demain samedi 12 en journée (sec, sans vent, 10° l'après-midi) ; du 14 au 16, les meilleures journées sèches et douces ; éviter le 13 et la fin de semaine prochaine.",
-  "Jardin : pas d'arrosage nécessaire ; profiter du 14 au 16 pour les travaux extérieurs et fixer les objets légers avant les 19 et 20.",
-  "Linge : samedi 12 en journée, à rentrer en fin d'après-midi, ou du 14 au 16.",
-  "Vêtements : équipement de pluie si vous roulez le 13 ou à partir du 17."
+  "Sorties moto : éviter demain dimanche 13 au moins jusqu'à midi ; du 14 au 16, les meilleures journées sèches et douces ; éviter la fin de semaine prochaine (pluie et rafales les 18 et 19).",
+  "Jardin : pas d'arrosage nécessaire ; profiter du 14 au 16 pour dégager gouttières et évacuations, fixer ou rentrer les objets légers avant le 18.",
+  "Linge : du 14 au 16 en journée.",
+  "Vêtements : équipement de pluie si vous roulez demain matin ou à partir du 17."
  ]
 }
