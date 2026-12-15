@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN mardi 15, <b>journée sèche et calme</b> : AROME, Météo-France et ECMWF ne donnent pas de pluie (0 % de risque dans les scénarios), vent faible (rafales 11 km/h), doux, 4° le matin et 13° l'après-midi. Encore sec et doux le 16. Puis <b>épisode pluvieux et venteux du 17 au 23</b> : pluie probable le 17 (72 %, à partir du matin), quasi certaine du 18 au 20 (98 à 100 %), la plus forte le 19 (environ 12 mm en médiane, jusqu'à 20 mm). <b>Vent fort de sud-ouest le 19</b>, surtout l'après-midi et le soir : rafales 57 km/h en médiane, 38 % des scénarios à 60 km/h ou plus, GFS 56 km/h vers 10h et ECMWF 73 km/h vers 22h. Encore venteux la nuit du 19 au 20 (ECMWF 55 km/h vers minuit). Rafales possibles aussi les 22 et 23 (GFS 60 km/h en fin de soirée). Pas d'orage.",
- "agreement": "Demain 15 et le 16, tous les modèles secs. Le 17, Météo-France 6,3 mm, UKMO 3,0 mm, AIFS 2,8 mm, ECMWF 1,5 mm. Le 18, entre 3,9 mm (ICON) et 10,0 mm (UKMO). Le 19, AIFS 18,0 mm, GFS 15,5 mm, UKMO 14,9 mm, ICON 10,1 mm, ECMWF 4,8 mm. Le 20, tous entre 3,6 et 10,8 mm. Vent le 19 : ECMWF 73 km/h, GFS 56 km/h, ICON 49 km/h, UKMO 45 km/h. Le 20, ECMWF 55 km/h. Les 22 et 23, GFS 60 km/h. Orage : aucun modèle n'en prévoit. Au-delà de mercredi, ce sont des tendances.",
- "changes": "Les cumuls de la fin de semaine baissent un peu : le 18 passe de 9,2 à 5,6 mm en médiane, le 19 de 15,2 à 11,9 mm, le 22 de 8,0 à 5,8 mm (et 8° l'après-midi au lieu de 11°). Le vent fort du 19 se confirme, avec un peu plus de scénarios à 60 km/h ou plus (30 à 38 %).",
+ "headline": "DEMAIN mercredi 16, <b>journée sèche</b> : AROME, Météo-France et ECMWF ne donnent pas de pluie (1 % de risque dans les scénarios). Vent de sud-est modéré (rafales 25 km/h en médiane, GFS 36 km/h vers 16h), doux, 2° le matin et 13° l'après-midi. Puis <b>épisode pluvieux et venteux du 17 au 23</b> : pluie probable le 17 (86 %, surtout l'après-midi), quasi certaine du 18 au 20 (97 à 100 %), la plus forte le 19 (environ 14 mm en médiane, jusqu'à 23 mm). <b>Vent fort de sud le 19</b> : rafales 54 km/h en médiane, 25 % des scénarios à 60 km/h ou plus, GFS 50 km/h vers 9h et ECMWF 73 km/h vers 22h. Encore venteux la nuit du 19 au 20 (ECMWF et GFS 55 km/h). Nouvelle journée bien arrosée le 22 (94 %, environ 10 mm). Pas d'orage.",
+ "agreement": "Demain 16, tous les modèles secs. Le 17, Météo-France, ECMWF, AIFS et ICON autour de 4,2 à 4,5 mm, UKMO 2,5 mm, GFS 0,8 mm. Le 18, entre 3,6 mm (ECMWF) et 9,2 mm (UKMO). Le 19, accord très net : tous entre 15,3 et 18,0 mm. Le 20, entre 1,7 mm (UKMO) et 9,6 mm (AIFS). Le 22, GFS 20,4 mm, ECMWF 7,6 mm, AIFS 5,5 mm. Vent : ECMWF 73 km/h le 19 au soir, GFS 50 km/h le 19 au matin, ECMWF et GFS 55 km/h la nuit du 19 au 20, ICON 52 km/h le 22. Orage : aucun modèle n'en prévoit. Au-delà de jeudi, ce sont des tendances.",
+ "changes": "La pluie du 19 se renforce un peu (11,9 à 14,5 mm en médiane), avec un bon accord des modèles. Le 22 devient plus arrosé (5,8 à 9,6 mm). Le vent fort du 19 se maintient, un peu moins de scénarios à 60 km/h ou plus (38 à 25 %), et le vent tourne plutôt au sud.",
  "days": {
-  "2026-12-15": ["cloud", "Sec et calme, doux", "Demain"],
-  "2026-12-16": ["cloud", "Sec, doux", "Tendance"],
-  "2026-12-17": ["rain", "Pluie probable à partir du matin", "Pluie"],
+  "2026-12-16": ["cloud", "Sec, doux", "Demain"],
+  "2026-12-17": ["rain", "Pluie probable, surtout l'après-midi", "Pluie"],
   "2026-12-18": ["rain", "Pluvieux", "Pluie"],
-  "2026-12-19": ["wind", "Pluvieux, vent fort de sud-ouest", "Vent fort"],
+  "2026-12-19": ["wind", "Pluvieux, vent fort de sud", "Vent fort"],
   "2026-12-20": ["rain", "Pluvieux, venteux la nuit", "Pluie"],
   "2026-12-21": ["rain", "Pluie probable", "Pluie"],
-  "2026-12-22": ["rain", "Pluie probable, venteux le soir", "Pluie"],
-  "2026-12-23": ["rain", "Pluie probable, venteux la nuit", "Pluie"]
+  "2026-12-22": ["rain", "Pluvieux, venteux", "Pluie"],
+  "2026-12-23": ["rain", "Pluie probable", "Tendance"],
+  "2026-12-24": ["cloud", "Précipitations possibles, frais", "Tendance"]
  },
  "tips": [
-  "Sorties moto : demain mardi 15 et mercredi 16, journées sèches et douces (13° l'après-midi) ; éviter du 17 au 23, surtout le 19 (pluie et rafales de sud-ouest jusqu'à 73 km/h selon ECMWF, vent de travers dangereux).",
-  "Jardin : profiter des 15 et 16 pour dégager gouttières et évacuations ; rentrer ou fixer mobilier, parasols, trampoline et poubelles avant le 19 ; prudence sous les arbres le 19 et la nuit suivante.",
-  "Linge : demain mardi 15 ou mercredi 16 en journée.",
+  "Sorties moto : demain mercredi 16, dernière journée sèche et douce avant une longue période humide ; éviter du 17 au 23, surtout le 19 (pluie forte et rafales de sud jusqu'à 73 km/h selon ECMWF, vent de travers dangereux).",
+  "Jardin : demain, dégager gouttières et évacuations ; rentrer ou fixer mobilier, parasols, trampoline et poubelles avant le 19 ; prudence sous les arbres le 19 et la nuit suivante.",
+  "Linge : demain mercredi 16 en journée.",
   "Vêtements : équipement de pluie complet si vous devez sortir à partir du 17."
  ]
 }
