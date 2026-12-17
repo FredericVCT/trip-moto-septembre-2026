@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN jeudi 17, <b>matinée plutôt sèche puis pluie l'après-midi et le soir</b> : 77 % de risque sur la journée, 17 % le matin, 67 % l'après-midi, 69 % le soir. Les modèles fins sont modestes (AROME 0,5 mm, Météo-France 0,7 mm, ECMWF 1,4 mm), UKMO plus arrosé (10,3 mm) ; environ 2 mm en médiane. Vent faible (rafales 14 km/h), 5 à 10°. Puis <b>pluie quasi continue du 18 au 22</b> (87 à 100 %), la plus forte le 19 (environ 18 mm en médiane, jusqu'à 26 mm). Vent de sud assez fort le 19 (rafales 46 km/h en médiane, GFS 57 km/h vers 9h) et la nuit du 19 au 20 (GFS 61 km/h vers 2h, ECMWF et UKMO 52 km/h). <b>Vent fort de nord-ouest le 22</b> : rafales 50 km/h en médiane, 22 % des scénarios à 60 km/h ou plus, ECMWF 53 km/h vers 14h. Accalmie relative à partir du 23. Pas d'orage.",
- "agreement": "Demain 17, gros écart : UKMO 10,3 mm, GFS 5,2 mm, ICON 4,2 mm, mais AROME, Météo-France et ECMWF sous 1,5 mm. Le 18, entre 3,2 mm (ECMWF) et 9,4 mm (UKMO). Le 19, tous nettement : Météo-France 26,8 mm, UKMO 24,2 mm, GFS 23,1 mm, AIFS et ICON 20,5 mm environ, ECMWF 13,9 mm. Le 20, ECMWF 17,8 mm, UKMO 14,0 mm, GFS 12,2 mm. Le 22, GFS isolé à 27,3 mm. Vent : GFS 57 km/h le 19 au matin et 61 km/h la nuit du 19 au 20, ECMWF et UKMO 52 km/h cette même nuit, ECMWF 53 km/h le 22. Orage : aucun modèle n'en prévoit. Au-delà de vendredi, ce sont des tendances.",
- "changes": "Le vent du 19 faiblit nettement : 5 % des scénarios à 60 km/h ou plus contre 25 % hier, ECMWF ne donne plus que 41 km/h (73 hier). En revanche la pluie du 19 augmente (14,5 à 17,8 mm en médiane) et le 21 devient plus arrosé (4,0 à 7,2 mm). Nouveau : vent fort de nord-ouest possible le 22.",
+ "headline": "DEMAIN vendredi 18, <b>journée pluvieuse</b> : 99 % de risque, sec en début de nuit puis pluie dès le matin (90 %) et toute l'après-midi (99 %). AROME 6,4 mm, Météo-France 6,7 mm, ECMWF 2,0 mm ; environ 5 mm en médiane, jusqu'à 8 mm. Vent de sud modéré (rafales 38 km/h en médiane), 5 à 9°. Puis <b>gros épisode pluvieux et venteux du 19 au 22</b> : le 19 très arrosé (environ 21 mm en médiane, jusqu'à 28 mm), puis 11 mm le 20. <b>Vent fort de sud à sud-ouest</b> : rafales 50 km/h en médiane les 19 et 20, GFS 54 km/h le 19 vers 10h, Météo-France 53 km/h le 19 vers 23h, puis la nuit du 19 au 20 GFS 69 km/h vers 1h, ECMWF 56 km/h vers 4h, Météo-France 59 km/h vers 7h. <b>Vent fort de nord-ouest le 22</b> (21 % des scénarios à 60 km/h ou plus, ECMWF 53 km/h vers 14h), avec un risque d'orage isolé signalé par ICON seul entre 2h et 5h. Retour au sec et au froid à partir du 23 (gelée possible le 25). Pas d'orage généralisé.",
+ "agreement": "Demain 18, tous mouillent : UKMO 7,6 mm, Météo-France 6,7 mm, AROME 6,4 mm, AIFS 6,3 mm, GFS 5,3 mm, ICON et ECMWF 2 mm. Le 19, accord net et fort : entre 18,5 mm (ECMWF) et 32,4 mm (UKMO). Le 20, entre 5,8 mm (ICON) et 13,3 mm (Météo-France). Le 22, UKMO 18,7 mm et ICON 11,4 mm, ECMWF sec. Vent : GFS 69 km/h, Météo-France 59 km/h et ECMWF 56 km/h la nuit du 19 au 20 ; ECMWF 53 km/h le 22. Orage : seul ICON en prévoit, le 22 entre 2h et 5h, d'où un risque d'orage affiché à 20 % ce jour-là (orage possible mais isolé). Au-delà de samedi, ce sont des tendances.",
+ "changes": "La pluie des 19 et 20 se renforce encore (17,8 à 20,6 mm le 19, 8,0 à 10,7 mm le 20). Le vent de la nuit du 19 au 20 se renforce aussi (GFS 69 km/h contre 61 hier). Nouveau : un risque d'orage isolé apparaît chez ICON la nuit du 21 au 22. Le vent fort du 22 se confirme.",
  "days": {
-  "2026-12-17": ["rain", "Pluie l'après-midi et le soir", "Demain"],
-  "2026-12-18": ["rain", "Pluvieux", "Pluie"],
-  "2026-12-19": ["rain", "Très pluvieux, venteux", "Pluie"],
-  "2026-12-20": ["rain", "Pluvieux, venteux la nuit", "Pluie"],
+  "2026-12-18": ["rain", "Pluvieux dès le matin", "Demain"],
+  "2026-12-19": ["wind", "Très pluvieux, vent fort de sud-ouest", "Vent fort"],
+  "2026-12-20": ["wind", "Pluvieux, vent fort la nuit", "Vent fort"],
   "2026-12-21": ["rain", "Pluvieux", "Pluie"],
-  "2026-12-22": ["wind", "Pluvieux, vent fort de nord-ouest", "Vent fort"],
-  "2026-12-23": ["cloud", "Précipitations possibles, frais", "Tendance"],
-  "2026-12-24": ["cloud", "Précipitations possibles", "Tendance"],
-  "2026-12-25": ["cloud", "Précipitations possibles, frais", "Tendance"]
+  "2026-12-22": ["wind", "Pluvieux, vent fort de nord-ouest, orageux la nuit (ICON)", "Vent fort"],
+  "2026-12-23": ["cloud", "Plutôt sec, frais", "Tendance"],
+  "2026-12-24": ["cloud", "Plutôt sec, frais", "Tendance"],
+  "2026-12-25": ["cloud", "Sec, gelée le matin", "Tendance"],
+  "2026-12-26": ["cloud", "Gelée le matin, précipitations possibles le soir", "Tendance"]
  },
  "tips": [
-  "Sorties moto : demain jeudi 17 le matin seulement, avant la pluie de l'après-midi ; éviter du 18 au 22 (pluie quasi continue, rafales jusqu'à 57 à 61 km/h selon GFS les 19 et 20, vent de travers le 22).",
-  "Jardin : pas d'arrosage nécessaire ; vérifier gouttières et évacuations avant le 19 (environ 18 mm attendus) ; fixer les objets légers avant la nuit du 19 au 20 et le 22.",
-  "Linge : pas de fenêtre fiable avant le 23 ; demain matin au plus.",
-  "Vêtements : équipement de pluie complet si vous devez sortir à partir de demain après-midi."
+  "Sorties moto : éviter du 18 au 22, surtout la nuit du 19 au 20 (rafales de sud jusqu'à 60 à 70 km/h selon GFS et Météo-France, vent de travers) et le 22 (vent de nord-ouest) ; retour possible à partir du 23, au sec mais froid.",
+  "Jardin : rentrer ou fixer mobilier, trampoline et poubelles avant le 19 au soir ; prudence sous les arbres la nuit du 19 au 20 et le 22 ; vérifier gouttières et évacuations (plus de 40 mm cumulés du 18 au 22) ; débrancher les appareils sensibles la nuit du 21 au 22 si l'orage se confirme.",
+  "Linge : pas de séchage dehors avant le 23.",
+  "Vêtements : équipement de pluie complet jusqu'au 22, puis gants chauds à partir du 23 (gelée possible le 25)."
  ]
 }
