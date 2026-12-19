@@ -46,11 +46,11 @@ LAB = {m: lab for m, lab in LAB.items() if m in d["det"]}
 MOOD = {"storm": ("⛈️", "#5a6b7c"), "sun": ("☀️", "#f2a516"), "hot": ("🌞", "#e9821b"), "rain": ("🌧️", "#6b7d8f"), "cloud": ("⛅", "#8aa4bd"), "wind": ("💨", "#7a8fa6")}
 def pill(txt, p):
     bg, fg = ("#e2f5e6", "#1b7a34") if p < 20 else (("#fff1cf", "#9a6300") if p < 50 else ("#ffe0e0", "#b52323"))
-    return f'<span style="display:inline-block;border-radius:20px;padding:2px 9px;font-weight:700;font-size:12px;background:{bg};color:{fg};white-space:nowrap">{txt}</span>'
+    return f'<span style="display:inline-block;border-radius:20px;padding:2px 9px;font-weight:700;font-size:12px;background-color:{bg};color:{fg};white-space:nowrap">{txt}</span>'
 def vent(r):
     g = r.get("gmed") if r.get("gmed") is not None else r["gust"]
     bg, fg = ("#e2f5e6", "#1b7a34") if g < 50 else (("#fff1cf", "#9a6300") if g < 70 else ("#ffe0e0", "#b52323"))
-    txt = f'<span style="display:inline-block;border-radius:20px;padding:2px 9px;font-weight:700;font-size:12px;background:{bg};color:{fg};white-space:nowrap">{"💨 " if g >= 50 else ""}{g:.0f} km/h</span>'
+    txt = f'<span style="display:inline-block;border-radius:20px;padding:2px 9px;font-weight:700;font-size:12px;background-color:{bg};color:{fg};white-space:nowrap">{"💨 " if g >= 50 else ""}{g:.0f} km/h</span>'
     extra = []
     if r.get("wdir"): extra.append(r["wdir"])
     if (r.get("w60") or 0) >= 5: extra.append(f"≥ 60 : {r['w60']} %")
@@ -110,7 +110,7 @@ def vfr_cell(v):
     if not v: return '<span style="color:#8a99a8">n.d.</span>'
     k = vfr_verdict(v)
     bg, fg = {"vfr": ("#e2f5e6", "#1b7a34"), "svfr": ("#fff1cf", "#9a6300"), "ifr": ("#ffe0e0", "#b52323")}[k]
-    return (f'<span style="display:inline-block;border-radius:20px;padding:2px 9px;font-weight:700;font-size:12px;background:{bg};color:{fg};white-space:nowrap">{VFRLAB[k]}</span>'
+    return (f'<span style="display:inline-block;border-radius:20px;padding:2px 9px;font-weight:700;font-size:12px;background-color:{bg};color:{fg};white-space:nowrap">{VFRLAB[k]}</span>'
             f'<div style="font-size:10.5px;color:#5a6b7c">VFR {v["vfr"]} % · spécial {v["svfr"]} % · IFR {v["ifr"]} %</div>')
 def daysum(arr, day, a=0, b=24):
     v = [x for t, x in zip(T, arr) if t[:10] == day and a <= int(t[11:13]) < b and x is not None]
@@ -185,26 +185,28 @@ def render():
     f = lambda x: f"{x:.1f}".replace(".", ",")
     H = []
     # jamais de texte blanc sur fond coloré : un client mail en thème sombre (Mail d'Apple) retire les fonds et le texte disparaît
+    # toujours background-color, jamais background : l'envoi par le connecteur Gmail supprime la forme courte (constaté le 19/12/2026),
+    # ainsi que les balises head, meta et style
     # fond blanc et couleurs imposés : sans cela, un client mail en mode sombre noircit le fond et garde le texte foncé
-    H.append('<html><head><meta charset="utf-8"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light only"><style>:root{color-scheme:light only}</style></head><body bgcolor="#ffffff" style="margin:0;padding:0;background:#ffffff;color:#1b2733">')
-    H.append('<table bgcolor="#ffffff" cellpadding="0" cellspacing="0" width="100%" style="width:100%;background:#ffffff"><tr><td bgcolor="#ffffff" style="background:#ffffff;padding:10px 8px">')
-    H.append('<div style="font-family:-apple-system,\'Helvetica Neue\',Arial,sans-serif;max-width:720px;margin:0 auto;color:#1b2733;background:#ffffff;font-size:13.5px">')
-    H.append(f'<div style="background:#e3edf7;color:#1A3A5C;border:2px solid #1A3A5C;border-radius:14px;padding:14px 18px"><div style="font-size:24px;font-weight:800;color:#1A3A5C">🌧️ Météo maison · Saint-Cyr-la-Roche</div><div style="font-size:13px;margin-top:4px;color:#1b2733">Point du {summ["issued"]} · 10 modèles (AROME, Météo-France, ECMWF IFS et AIFS, ICON, GFS, UKMO) + {rows[0]["n"]} scénarios d\'ensemble</div></div>')
-    H.append('<div style="background:#eef4fa;color:#1b2733;border-left:5px solid #2f6ea0;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:14px"><b>En résumé :</b> ' + com["headline"] + '</div>')
+    H.append('<html><head><meta charset="utf-8"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light only"><style>:root{color-scheme:light only}</style></head><body bgcolor="#ffffff" style="margin:0;padding:0;background-color:#ffffff;color:#1b2733">')
+    H.append('<table bgcolor="#ffffff" cellpadding="0" cellspacing="0" width="100%" style="width:100%;background-color:#ffffff"><tr><td bgcolor="#ffffff" style="background-color:#ffffff;padding:10px 8px">')
+    H.append('<div style="font-family:-apple-system,\'Helvetica Neue\',Arial,sans-serif;max-width:720px;margin:0 auto;color:#1b2733;background-color:#ffffff;font-size:13.5px">')
+    H.append(f'<div style="background-color:#e3edf7;color:#1A3A5C;border:2px solid #1A3A5C;border-radius:14px;padding:14px 18px"><div style="font-size:24px;font-weight:800;color:#1A3A5C">🌧️ Météo maison · Saint-Cyr-la-Roche</div><div style="font-size:13px;margin-top:4px;color:#1b2733">Point du {summ["issued"]} · 10 modèles (AROME, Météo-France, ECMWF IFS et AIFS, ICON, GFS, UKMO) + {rows[0]["n"]} scénarios d\'ensemble</div></div>')
+    H.append('<div style="background-color:#eef4fa;color:#1b2733;border-left:5px solid #2f6ea0;border-radius:8px;padding:10px 14px;margin:12px 0;font-size:14px"><b>En résumé :</b> ' + com["headline"] + '</div>')
     if com.get("changes"):
-        H.append('<div style="background:#fff8e6;color:#1b2733;border-left:5px solid #e9a21b;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:13px"><b>🔄 Ce qui a changé depuis le briefing du ' + summ.get("prev_issued", "précédent") + '</b><div style="margin-top:4px">' + com["changes"] + '</div></div>')
-    H.append('<div style="background:#eef1f5;color:#1b2733;border-left:5px solid #8aa4bd;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:13px"><b>⚖️ Accord des modèles</b><div style="margin-top:4px">' + com["agreement"] + '</div></div>')
+        H.append('<div style="background-color:#fff8e6;color:#1b2733;border-left:5px solid #e9a21b;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:13px"><b>🔄 Ce qui a changé depuis le briefing du ' + summ.get("prev_issued", "précédent") + '</b><div style="margin-top:4px">' + com["changes"] + '</div></div>')
+    H.append('<div style="background-color:#eef1f5;color:#1b2733;border-left:5px solid #8aa4bd;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:13px"><b>⚖️ Accord des modèles</b><div style="margin-top:4px">' + com["agreement"] + '</div></div>')
     H.append('<table cellpadding="0" cellspacing="4" style="width:100%;border-collapse:separate;margin:8px 0"><tr>')
     for r in rows[:5]:
         dd = datetime.date.fromisoformat(r["day"]); e, c = MOOD[C[r["day"]][0]]
-        H.append(f'<td style="background:#f3f6fa;color:#1b2733;border:2px solid {c};border-radius:12px;padding:8px 4px;text-align:center;width:20%"><div style="font-size:26px">{e}</div><div style="font-weight:700;font-size:13px">{JOURS[dd.weekday()]} {dd.day}</div><div style="font-size:11px">{C[r["day"]][2]}</div><div style="font-size:15px;font-weight:800">{r["tmin"]:.0f} → {r["tmax"]:.0f}°</div></td>')
+        H.append(f'<td style="background-color:#f3f6fa;color:#1b2733;border:2px solid {c};border-radius:12px;padding:8px 4px;text-align:center;width:20%"><div style="font-size:26px">{e}</div><div style="font-weight:700;font-size:13px">{JOURS[dd.weekday()]} {dd.day}</div><div style="font-size:11px">{C[r["day"]][2]}</div><div style="font-size:15px;font-weight:800">{r["tmin"]:.0f} → {r["tmax"]:.0f}°</div></td>')
     H.append('</tr><tr>')
     for r in rows[5:]:
         dd = datetime.date.fromisoformat(r["day"]); e, c = MOOD[C[r["day"]][0]]
-        H.append(f'<td style="background:#f3f6fa;color:#1b2733;border:2px solid {c};border-radius:12px;padding:8px 4px;text-align:center;width:20%"><div style="font-size:26px">{e}</div><div style="font-weight:700;font-size:13px">{JOURS[dd.weekday()]} {dd.day}</div><div style="font-size:11px">{C[r["day"]][2]}</div><div style="font-size:15px;font-weight:800">{r["tmin"]:.0f} → {r["tmax"]:.0f}°</div></td>')
+        H.append(f'<td style="background-color:#f3f6fa;color:#1b2733;border:2px solid {c};border-radius:12px;padding:8px 4px;text-align:center;width:20%"><div style="font-size:26px">{e}</div><div style="font-weight:700;font-size:13px">{JOURS[dd.weekday()]} {dd.day}</div><div style="font-size:11px">{C[r["day"]][2]}</div><div style="font-size:15px;font-weight:800">{r["tmin"]:.0f} → {r["tmax"]:.0f}°</div></td>')
     H.append('</tr></table>')
     th = 'style="font-size:11px;color:#5a6b7c;padding:6px 4px 2px"'
-    H.append(f'<div style="border:2px solid #dde5ee;border-radius:14px;margin:10px 0;overflow:hidden;background:#ffffff;color:#1b2733"><div style="background:#e3edf7;color:#1A3A5C;border-bottom:3px solid #1A3A5C;padding:9px 14px;font-weight:800;font-size:15px">📅 Jour par jour</div><table cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;font-size:11px;color:#5a6b7c;padding:6px 10px 2px">JOUR</th><th {th}>🌡️ TEMP.</th><th {th}>🌧️ RISQUE ≥ 1 mm</th><th {th}>CUMUL</th><th {th}>⚡ ORAGE</th><th {th}>💨 RAFALES</th></tr>')
+    H.append(f'<div style="border:2px solid #dde5ee;border-radius:14px;margin:10px 0;overflow:hidden;background-color:#ffffff;color:#1b2733"><div style="background-color:#e3edf7;color:#1A3A5C;border-bottom:3px solid #1A3A5C;padding:9px 14px;font-weight:800;font-size:15px">📅 Jour par jour</div><table cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;font-size:11px;color:#5a6b7c;padding:6px 10px 2px">JOUR</th><th {th}>🌡️ TEMP.</th><th {th}>🌧️ RISQUE ≥ 1 mm</th><th {th}>CUMUL</th><th {th}>⚡ ORAGE</th><th {th}>💨 RAFALES</th></tr>')
     td = 'style="padding:6px 4px;border-top:1px solid #eef2f6;text-align:center;white-space:nowrap;color:#1b2733"'
     for r in rows:
         dd = datetime.date.fromisoformat(r["day"])
@@ -213,23 +215,23 @@ def render():
     H.append('</table><div style="font-size:11px;color:#5a6b7c;padding:6px 10px 8px">Risque : part des scénarios d\'ensemble (ECMWF, AIFS, ICON, GFS) qui donnent au moins 1 mm dans la journée. Cumul : valeur médiane, et entre parenthèses le cumul atteint dans les 10 % de scénarios les plus pluvieux. Orage : part des scénarios où une même heure combine forte énergie convective (CAPE ≥ 800 J/kg) et pluie, relevée à 20 % au moins si un modèle prévoit explicitement de l\'orage. Rafales : rafale maximale du jour (médiane des scénarios), avec la direction du vent et la part des scénarios dépassant 60 et 80 km/h.</div></div>')
     vr = [r for r in rows[:5] if r.get("vfr")]
     if vr:
-        H.append(f'<div style="border:2px solid #dde5ee;border-radius:14px;margin:10px 0;overflow:hidden;background:#ffffff;color:#1b2733"><div style="background:#e3edf7;color:#1A3A5C;border-bottom:3px solid #4A9ED6;padding:9px 14px;font-weight:800;font-size:15px">✈️ Vol VFR à Brive (LFSL)</div><table cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;font-size:11px;color:#5a6b7c;padding:6px 10px 2px">JOUR</th><th {th}>MATIN</th><th {th}>APRÈS-MIDI</th></tr>')
+        H.append(f'<div style="border:2px solid #dde5ee;border-radius:14px;margin:10px 0;overflow:hidden;background-color:#ffffff;color:#1b2733"><div style="background-color:#e3edf7;color:#1A3A5C;border-bottom:3px solid #4A9ED6;padding:9px 14px;font-weight:800;font-size:15px">✈️ Vol VFR à Brive (LFSL)</div><table cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse"><tr><th style="text-align:left;font-size:11px;color:#5a6b7c;padding:6px 10px 2px">JOUR</th><th {th}>MATIN</th><th {th}>APRÈS-MIDI</th></tr>')
         for r in vr:
             dd = datetime.date.fromisoformat(r["day"])
             H.append(f'<tr><td style="padding:6px 10px;border-top:1px solid #eef2f6;font-weight:600;color:#1b2733">{JOURS[dd.weekday()]} {dd.day:02d}/{dd.month:02d}</td><td {td}>{vfr_cell(r["vfr"].get("matin"))}</td><td {td}>{vfr_cell(r["vfr"].get("aprem"))}</td></tr>')
         H.append('</table><div style="font-size:11px;color:#5a6b7c;padding:6px 10px 8px">Part des heures de jour, tous modèles confondus, en VFR (plafond ≥ 1500 ft et visibilité ≥ 5 km), VFR spécial (plafond 600 à 1500 ft ou visibilité 1,5 à 5 km) ou IFR (en dessous). Plafond estimé à partir des nuages bas et de l\'humidité des modèles par niveau : ordre de grandeur, non officiel. Avant tout vol : TAF, METAR et TEMSI sur SOFIA-Briefing ou Aeroweb.</div></div>')
-    H.append('<div style="border:2px solid #dde5ee;border-radius:14px;margin:10px 0;overflow:hidden;background:#ffffff;color:#1b2733"><div style="background:#e3edf7;color:#1A3A5C;border-bottom:3px solid #6b7d8f;padding:9px 14px;font-weight:800;font-size:15px">⏰ Quand pleut-il ? Risque d\'au moins 0,5 mm par tranche de 6 h</div><table cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse">')
+    H.append('<div style="border:2px solid #dde5ee;border-radius:14px;margin:10px 0;overflow:hidden;background-color:#ffffff;color:#1b2733"><div style="background-color:#e3edf7;color:#1A3A5C;border-bottom:3px solid #6b7d8f;padding:9px 14px;font-weight:800;font-size:15px">⏰ Quand pleut-il ? Risque d\'au moins 0,5 mm par tranche de 6 h</div><table cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse">')
     H.append(f'<tr><th style="text-align:left;font-size:11px;color:#5a6b7c;padding:6px 10px 2px">JOUR</th><th {th}>NUIT 0-6h</th><th {th}>MATIN 6-12h</th><th {th}>APRÈS-MIDI 12-18h</th><th {th}>SOIR 18-24h</th></tr>')
     for r in rows[:7]:
         dd = datetime.date.fromisoformat(r["day"])
         H.append(f'<tr><td style="padding:6px 10px;border-top:1px solid #eef2f6;font-weight:600;color:#1b2733">{JOURS[dd.weekday()]} {dd.day:02d}/{dd.month:02d}</td>' + "".join(f'<td {td}>{pill(str(v) + " %", v)}</td>' for v in r["bl"].values()) + "</tr>")
     H.append('</table></div>')
-    H.append('<div style="border:2px solid #dde5ee;border-radius:14px;margin:10px 0;overflow:hidden;background:#ffffff;color:#1b2733"><div style="background:#e3edf7;color:#1A3A5C;border-bottom:3px solid #8aa4bd;padding:9px 14px;font-weight:800;font-size:15px">🔬 Détail des modèles (cumul du jour en mm, rafales si vent notable)</div><table cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse">')
+    H.append('<div style="border:2px solid #dde5ee;border-radius:14px;margin:10px 0;overflow:hidden;background-color:#ffffff;color:#1b2733"><div style="background-color:#e3edf7;color:#1A3A5C;border-bottom:3px solid #8aa4bd;padding:9px 14px;font-weight:800;font-size:15px">🔬 Détail des modèles (cumul du jour en mm, rafales si vent notable)</div><table cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse">')
     for r in [x for x in rows if x["p90"] >= .2 or x.get("tsm") or (x.get("gmed") or x["gust"]) >= 45]:
         dd = datetime.date.fromisoformat(r["day"])
         H.append(f'<tr><td style="padding:5px 10px;border-top:1px solid #eef2f6;font-weight:600;white-space:nowrap;color:#1b2733">{JOURS[dd.weekday()]} {dd.day:02d}</td><td style="padding:5px 10px;border-top:1px solid #eef2f6;font-size:12px;color:#1b2733">{" · ".join(r["det"])}{(" · <b>⚡ orage : " + ", ".join(r["tsm"]) + "</b>") if r.get("tsm") else ""}{wline(r)}</td></tr>')
     H.append('</table><div style="font-size:11px;color:#5a6b7c;padding:6px 10px 8px">AROME couvre 2 jours, Météo-France 4, ICON et UKMO 7, ECMWF et GFS 10.</div></div>')
-    H.append('<div style="background:#eef7ee;color:#1b2733;border-left:5px solid #1b7a34;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:13px"><b>🧰 Conseils pratiques</b><ul style="margin:6px 0 0 18px;padding:0">' + "".join(f"<li>{t}</li>" for t in com["tips"]) + '</ul></div>')
+    H.append('<div style="background-color:#eef7ee;color:#1b2733;border-left:5px solid #1b7a34;border-radius:8px;padding:10px 14px;margin:10px 0;font-size:13px"><b>🧰 Conseils pratiques</b><ul style="margin:6px 0 0 18px;padding:0">' + "".join(f"<li>{t}</li>" for t in com["tips"]) + '</ul></div>')
     H.append('<div style="font-size:11px;color:#8a99a8;text-align:center;margin:14px 0 4px">Données Open-Meteo · analyse Claude Code · <a href="https://github.com/FredericVCT/trip-moto-septembre-2026/tree/claude/precipitation-forecast-analysis-dctml0/meteo-maison" style="color:#8a99a8">sources et scripts</a></div></div>')
     H.append('</td></tr></table></body></html>')
     open(os.path.join(HERE, "email.html"), "w").write("\n".join(H))
