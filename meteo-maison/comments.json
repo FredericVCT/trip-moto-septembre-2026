@@ -1,22 +1,58 @@
 {
- "headline": "DEMAIN samedi 19, <b>journée très pluvieuse et venteuse</b> : pluie quasi certaine toute la journée (100 %), environ 21 mm en médiane, jusqu'à 28 mm. AROME 26,2 mm, Météo-France 25,9 mm, ECMWF 19,3 mm. <b>Vent fort de sud-ouest</b> : rafales 52 km/h en médiane, UKMO 52 km/h vers 13h, GFS 62 km/h vers 23h. Doux, 7 à 9°. <b>Encore vent fort la nuit du 19 au 20</b> (55 km/h en médiane, GFS 64 km/h vers 1h, AROME 52 km/h vers 3h) et pluie le 20 (environ 12 mm). Pluie encore les 21 et 22, avec un orage isolé possible selon ICON seul la nuit du 21 au 22 (23h à 2h) et des rafales de nord-ouest le 22 (ECMWF 53 km/h). Retour au sec à partir du 23, frais. <b>Vol VFR à Brive demain</b> : matin VFR spécial (VFR 46 %), après-midi VFR spécial (VFR 51 %). Prochain créneau VFR probable : dimanche 20 après-midi (VFR 74 %).",
- "agreement": "Demain 19, accord net : GFS 26,5 mm, AROME et UKMO 26,2 mm, Météo-France 25,9 mm, AIFS 21,6 mm, ECMWF 19,3 mm, ICON 13,4 mm. Le 20, entre 6,0 mm (ICON) et 19,5 mm (UKMO). Les 21 et 22, tous entre 2,7 et 11,5 mm. Vent : GFS 62 km/h le 19 au soir et 64 km/h la nuit suivante, UKMO 52 km/h le 19, AROME 52 km/h la nuit du 19 au 20, ECMWF 53 km/h le 22. Orage : seul ICON en prévoit, le 21 de 23h à minuit et le 22 de minuit à 2h ; aucun scénario d'ensemble ne le confirme. Au-delà de dimanche, ce sont des tendances.",
- "changes": "Prévisions globalement stables pour la pluie et le vent du week-end. Nouveau : ICON place désormais son orage isolé dès la fin de soirée du 21. Le 24 est un peu plus doux (9° au lieu de 6°). Le vol VFR à Brive figure pour la première fois dans ce briefing : difficile demain, plus favorable à partir du 20 après-midi.",
+ "headline": "DEMAIN dimanche 20, <b>journée pluvieuse et venteuse</b> : pluie quasi certaine toute la journée (100 %), environ 9 mm en médiane, jusqu'à 14 mm. AROME et Météo-France 9,1 mm, ECMWF 5,0 mm. <b>Rafales de sud-ouest en fin de nuit</b> : 49 km/h en médiane des scénarios, ECMWF et UKMO 52 km/h vers 3h à 4h, GFS 57 km/h vers 3h. 6 à 9°. Pluie encore le 21 (environ 8 mm, surtout l'après-midi et le soir) et la nuit du 21 au 22 (environ 5 mm), sans orage. Retour au sec à partir du 23, frais, jusqu'au 26 au moins. <b>Vol VFR à Brive demain</b> : matin IFR (VFR 25 %), après-midi VFR probable (VFR 66 %).",
+ "agreement": "Demain 20, accord net sur la pluie : AIFS 9,3 mm, AROME et Météo-France 9,1 mm, UKMO 7,6 mm, GFS 6,5 mm, ECMWF 5,0 mm, ICON 4,6 mm. Le 21, entre 7,6 mm (ECMWF) et 12,3 mm (Météo-France). Le 22, entre 1,9 mm (ICON) et 9,0 mm (GFS). Vent demain : GFS 57 km/h vers 3h, ECMWF et UKMO 52 km/h vers 3h à 4h, AROME et Météo-France 48 km/h vers 4h, ICON 37 km/h. Les jours suivants, aucun modèle ne dépasse 41 km/h. Orage : aucun modèle n'en prévoit. Au-delà du 22, ce sont des tendances.",
+ "changes": "Demain un peu moins arrosé (9 mm au lieu de 12 mm) et rafales de la nuit en baisse (49 km/h en médiane au lieu de 55, mais encore 57 km/h selon GFS). L'orage isolé que prévoyait ICON pour la nuit du 21 au 22 a disparu. Vol VFR à Brive : le matin de demain passe de VFR spécial à IFR, l'après-midi reste VFR probable. Le 27 est annoncé plus frais (7° au lieu de 10°).",
  "days": {
-  "2026-12-19": ["wind", "Très pluvieux, vent fort de sud-ouest", "Demain"],
-  "2026-12-20": ["wind", "Pluvieux, vent fort la nuit", "Vent fort"],
-  "2026-12-21": ["rain", "Pluvieux, orageux en fin de soirée (ICON)", "Pluie"],
-  "2026-12-22": ["rain", "Pluie la nuit, orageux (ICON), venteux", "Pluie"],
-  "2026-12-23": ["cloud", "Plutôt sec, frais", "Tendance"],
-  "2026-12-24": ["cloud", "Plutôt sec", "Tendance"],
-  "2026-12-25": ["cloud", "Sec", "Tendance"],
-  "2026-12-26": ["cloud", "Sec, frais", "Tendance"],
-  "2026-12-27": ["cloud", "Précipitations possibles", "Tendance"]
+  "2026-12-20": [
+   "rain",
+   "Pluvieux, venteux en fin de nuit (sud-ouest)",
+   "Demain"
+  ],
+  "2026-12-21": [
+   "rain",
+   "Pluvieux, surtout l'après-midi et le soir",
+   "Pluie"
+  ],
+  "2026-12-22": [
+   "rain",
+   "Pluie la nuit, puis sec",
+   "Pluie"
+  ],
+  "2026-12-23": [
+   "cloud",
+   "Sec, frais",
+   "Tendance"
+  ],
+  "2026-12-24": [
+   "cloud",
+   "Sec",
+   "Tendance"
+  ],
+  "2026-12-25": [
+   "cloud",
+   "Sec",
+   "Tendance"
+  ],
+  "2026-12-26": [
+   "cloud",
+   "Plutôt sec, froid",
+   "Tendance"
+  ],
+  "2026-12-27": [
+   "cloud",
+   "Précipitations possibles",
+   "Tendance"
+  ],
+  "2026-12-28": [
+   "cloud",
+   "Faibles pluies possibles",
+   "Tendance"
+  ]
  },
  "tips": [
-  "Sorties moto : éviter du 19 au 22, surtout demain et la nuit suivante (pluie forte, rafales de sud-ouest jusqu'à 62 à 64 km/h selon GFS, vent de travers) ; retour possible à partir du 23 sur routes sèches mais froides.",
-  "Jardin : rentrer ou fixer mobilier, trampoline et poubelles dès ce soir ; prudence sous les arbres demain et la nuit du 19 au 20 ; vérifier gouttières et évacuations (environ 45 mm cumulés du 19 au 22).",
+  "Sorties moto : éviter demain (pluie continue, rafales de sud-ouest jusqu'à 57 km/h selon GFS en fin de nuit, vent de travers) et le 21 ; retour possible à partir du 23 sur routes sèches mais froides.",
+  "Jardin : fixer ou rentrer mobilier, trampoline et poubelles ce soir avant les rafales de la nuit ; prudence sous les arbres demain matin.",
   "Linge : pas de séchage dehors avant le 23.",
-  "Vêtements : équipement de pluie complet jusqu'au 22."
+  "Vêtements : équipement de pluie jusqu'au 22, puis tenue chaude (0 à 3° au petit matin)."
  ]
 }
