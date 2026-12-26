@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN samedi 26, <b>journée sèche et calme</b> : risque de pluie nul (0 %), au plus 0,3 mm selon AIFS, vent faible (rafales 14 km/h en médiane), pas d'orage. 2 à 6°. Petite pluie quasi certaine le 27 (97 %, environ 3 mm), surtout la nuit puis l'après-midi. Le 28 et le 29 plutôt secs et plus doux. Puis <b>temps pluvieux du 30 au 3 janvier</b> (tendance), le 30 le plus arrosé (environ 10 mm). Pas de vent fort en médiane, mais des rafales ponctuelles selon un ou deux modèles : ECMWF 62 km/h le 1er vers 15h (secteur sud-ouest), ECMWF 54 km/h et GFS 56 km/h le 2 (sud-ouest), GFS 63 km/h le 3 vers 16h (nord-ouest). <b>Vol VFR à Brive demain</b> : matin VFR probable (VFR 71 %), après-midi VFR probable (VFR 86 %).",
- "agreement": "Demain 26, tous les modèles sont à sec (au plus 0,3 mm, AIFS). Le 27, bon accord sur une petite pluie, de 2,2 mm (GFS) à 4,4 mm (AIFS). Le 28, UKMO seul donne 1,8 mm, les autres moins de 0,5 mm. Le 30, accord sur une vraie pluie, de 8,8 mm (AIFS) à 15,3 mm (UKMO). Le 1er janvier, gros écart : ECMWF 43,3 mm contre 0,3 mm pour ICON. Le 3, GFS 37,7 mm contre 0,6 mm pour ECMWF. Vent : ECMWF 62 km/h le 1er et 54 km/h le 2, GFS 56 km/h le 2 et 63 km/h le 3 ; ailleurs, aucun modèle ne dépasse 47 km/h. Orage : aucun modèle n'en prévoit. Au-delà du 27, ce sont des tendances.",
- "changes": "Le 29 s'assèche nettement (16 % de risque au lieu de 53 %). Radoucissement à partir du 28, avec des maximales de 10 à 11° au lieu de 5 à 7°. Le 2 janvier un peu plus arrosé (9,3 mm au lieu de 6,8 mm). Vol VFR à Brive : le 28 se dégrade (IFR le matin, VFR spécial l'après-midi, au lieu de VFR probable), le matin du 29 passe en VFR spécial ; demain 26 reste VFR probable.",
+ "headline": "DEMAIN dimanche 27, <b>petite pluie quasi certaine</b> (98 %, environ 3 mm, jusqu'à 4 mm), surtout la nuit (88 %) puis l'après-midi (78 %), avec une accalmie probable le matin (21 %). Vent faible (rafales 24 km/h en médiane), pas d'orage, 4 à 9°. <b>Le 28 et le 29 plutôt secs et doux</b> (jusqu'à 10 à 11°). Puis <b>temps pluvieux et parfois venteux du 30 au 4 janvier</b> (tendance) : environ 7 mm le 30, 8 mm le 31, 11 mm le 2. Vent fort selon certains modèles seulement : GFS 51 km/h le 30 vers 16h, 50 km/h le 31 vers 7h, <b>77 km/h le 1er vers 18h</b> (nord-ouest, ICON 54 km/h vers 19h), 56 km/h le 2 vers 22h, ECMWF 60 km/h le 3 vers 18h (ouest) ; en médiane, les rafales restent sous 50 km/h. <b>Vol VFR à Brive demain</b> : matin VFR probable (VFR 61 %), après-midi VFR spécial (VFR 29 %). Prochain créneau VFR probable ensuite : le 29, matin (VFR 83 %) et après-midi (VFR 80 %).",
+ "agreement": "Demain 27, bon accord sur une petite pluie, de 1,8 mm (GFS) à 4,7 mm (ICON), AROME 2,8 mm. Le 28, au plus 1,2 mm (UKMO) ; le 29, tous sous 0,5 mm. Le 30, de 5,7 mm (ICON) à 12,2 mm (UKMO) ; le 31, de 4,8 mm (ICON) à 16,2 mm (GFS). Le 1er janvier, gros écart : AIFS 24,8 mm et ICON 22,2 mm contre 1,8 mm pour UKMO. Le 2, AIFS 42,8 mm contre 7,0 mm pour GFS. Vent : GFS le plus fort (77 km/h le 1er), ICON 54 km/h le 1er, ECMWF 60 km/h le 3 ; UKMO ne dépasse pas 37 km/h. Orage : aucun modèle n'en prévoit. Au-delà du 28, ce sont des tendances.",
+ "changes": "Le 30 un peu moins arrosé (7,0 mm au lieu de 9,5 mm), le 31 un peu plus (8,4 mm au lieu de 5,6 mm). Fin du radoucissement le 1er et le 2 (maximales de 7 à 8° au lieu de 11°). Rafales plus fortes selon GFS le 1er (77 km/h). Vol VFR à Brive en amélioration : le matin du 27 passe en VFR probable, le matin du 28 de IFR à VFR spécial, le 29 en VFR probable toute la journée.",
  "days": {
-  "2026-12-26": ["cloud", "Sec", "Demain"],
-  "2026-12-27": ["rain", "Petite pluie, surtout la nuit et l'après-midi", "Pluie"],
-  "2026-12-28": ["cloud", "Plutôt sec, plus doux", "Tendance"],
-  "2026-12-29": ["cloud", "Plutôt sec, doux", "Tendance"],
-  "2026-12-30": ["rain", "Pluvieux", "Pluie"],
-  "2026-12-31": ["rain", "Pluvieux", "Pluie"],
-  "2027-01-01": ["rain", "Pluvieux, venteux selon ECMWF", "Pluie"],
-  "2027-01-02": ["rain", "Pluvieux, venteux selon ECMWF et GFS", "Pluie"],
-  "2027-01-03": ["rain", "Pluvieux, venteux selon GFS", "Pluie"]
+  "2026-12-27": ["rain", "Petite pluie, la nuit et l'après-midi", "Demain"],
+  "2026-12-28": ["cloud", "Plutôt sec, doux", "Tendance"],
+  "2026-12-29": ["cloud", "Sec, doux", "Tendance"],
+  "2026-12-30": ["rain", "Pluvieux, venteux selon GFS", "Pluie"],
+  "2026-12-31": ["rain", "Pluvieux, venteux selon GFS", "Pluie"],
+  "2027-01-01": ["rain", "Pluvieux, venteux selon GFS et ICON", "Pluie"],
+  "2027-01-02": ["rain", "Pluvieux, venteux selon GFS", "Pluie"],
+  "2027-01-03": ["rain", "Pluvieux, venteux selon ECMWF et GFS", "Pluie"],
+  "2027-01-04": ["rain", "Pluvieux", "Pluie"]
  },
  "tips": [
-  "Sorties moto : demain 26 sec mais froid (2 à 6°) ; le 28 et le 29 plus doux et plutôt secs.",
-  "Jardin : rien à arroser ; travaux extérieurs plutôt demain, le 28 ou le 29.",
-  "Linge : séchage dehors possible demain, puis le 29.",
-  "Vêtements : tenue chaude demain, imperméable le 27 et à partir du 30."
+  "Sorties moto : demain, plutôt le matin, mieux le 29 (sec et doux) ; à partir du 30, prévoir la pluie et du vent de travers possible.",
+  "Jardin : rien à arroser ; travaux extérieurs le 28 ou le 29, et fixer ou rentrer mobilier et poubelles avant le 30.",
+  "Linge : séchage dehors possible le 29, pas demain.",
+  "Vêtements : imperméable demain et à partir du 30, tenue chaude."
  ]
 }
