@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN mercredi 30, <b>sec la journée, pluie le soir</b> : risque de pluie 100 % sur la journée mais concentré après 18h (10 % l'après-midi, 100 % le soir), environ 5 mm, de 2,4 mm (GFS) à 7,6 mm (Météo-France). Vent modéré (rafales 35 km/h en médiane, secteur ouest), pas d'orage. 4 à 9°. Le 31, pluie toute la journée (environ 8 mm), avec des rafales de 62 à 68 km/h vers 5h selon AROME et Météo-France. <b>Gros épisode de pluie et de vent le 1er janvier</b> : environ 33 mm (jusqu'à 47 mm), <b>vent fort de secteur ouest</b>, rafales médianes 62 km/h, 59 % des scénarios à 60 km/h ou plus et 4 % à 80 km/h ou plus ; Météo-France 76 km/h vers 15h, GFS 72 km/h vers 23h, ECMWF 71 km/h vers 15h, ICON 69 km/h vers 14h. <b>Encore très arrosé le 2</b> (environ 23 mm) avec du vent fort possible (rafales médianes 59 km/h, 44 % des scénarios à 60 km/h ou plus, GFS 80 km/h vers 7h). Plus sec et froid le 3 et le 4 (gelées à -1°). <b>Vol VFR à Brive demain</b> : matin VFR probable (VFR 93 %), après-midi VFR spécial (VFR 57 %).",
- "agreement": "Demain 30, tous les modèles donnent de la pluie le soir, de 2,4 mm (GFS) à 7,6 mm (Météo-France). Le 31, de 5,2 mm (ICON) à 12,3 mm (Météo-France). Le 1er janvier, accord net sur un gros épisode, de 32,5 mm (UKMO) à 61,6 mm (GFS), et sur le vent : tous les modèles entre 61 et 76 km/h. Le 2, de 12,0 mm (ICON) à 54,1 mm (GFS) ; seul GFS donne du vent fort (80 km/h vers 7h), les autres restent sous 40 km/h. Le 3, presque sec selon ECMWF et ICON, ICON donnant 53 km/h vers 16h. Plus loin, vent ponctuel selon un seul modèle : GFS 53 km/h le 5, ECMWF 66 km/h le 6. Orage : aucun modèle n'en prévoit. Au-delà du 31, ce sont des tendances.",
- "changes": "Le 1er janvier s'aggrave nettement : 33,4 mm au lieu de 19,3 mm, rafales médianes 62 km/h au lieu de 44, et 59 % des scénarios à 60 km/h ou plus au lieu de 18 %. Le 2 aussi plus arrosé (23,4 mm au lieu de 11,1 mm). Le 3 devient incertain (46 % au lieu de 71 %), le 4 moins arrosé, le 5 moins doux (9° au lieu de 12°). Vol VFR à Brive : l'après-midi de demain passe en VFR spécial, le matin du 2 de IFR à VFR spécial.",
+ "headline": "DEMAIN jeudi 31, <b>pluie quasi continue</b> : risque 100 % du matin à l'après-midi, un peu moins le soir (56 %), environ 8 mm en médiane, mais 17,5 mm selon AROME et 20,9 mm selon Météo-France. Vent de secteur sud-ouest assez soutenu (rafales médianes 49 km/h), avec 61 à 62 km/h vers 6h selon AROME et Météo-France. Pas d'orage. 4 à 8°. <b>Épisode de pluie et de vent fort à très fort le 1er janvier</b> : environ 44 mm en médiane (jusqu'à 60 mm), rafales médianes 68 km/h de secteur sud-ouest, 89 % des scénarios à 60 km/h ou plus et 12 % à 80 km/h ou plus ; GFS 89 km/h vers 16h, AROME 73 km/h vers 16h, Météo-France 68 km/h et ICON 66 km/h vers 13h, ECMWF 62 km/h vers 14h. <b>Le 2, pluie la nuit et le matin</b> (environ 20 mm) et <b>vent fort possible en début de nuit</b> (22 % des scénarios à 60 km/h ou plus, ECMWF 59 km/h et ICON 58 km/h vers 2h). Puis plus sec et froid le 3 et le 4 (gelées jusqu'à -3°). <b>Vol VFR à Brive demain</b> : matin VFR probable (VFR 82 %), après-midi VFR probable (VFR 86 %).",
+ "agreement": "Demain 31, gros écart sur la pluie : AROME 17,5 mm et Météo-France 20,9 mm, contre 8,5 à 10,0 mm pour ECMWF, AIFS, GFS et UKMO, et 1,1 mm seulement pour ICON. Vent : AROME 61 km/h et Météo-France 62 km/h vers 6h, les autres modèles entre 39 et 48 km/h. Le 1er janvier, très bon accord : tous les modèles entre 44,8 mm (ECMWF) et 63,7 mm (GFS), et tous entre 59 km/h (UKMO) et 89 km/h (GFS) de rafales. Le 2, de 12,9 mm (Météo-France) à 25,5 mm (ECMWF) ; vent fort la nuit selon ECMWF (59 km/h) et ICON (58 km/h), les autres sous 32 km/h. Le 3, presque sec, seul ECMWF donne 2,7 mm. Orage : aucun modèle n'en prévoit. Au-delà du 1er, ce sont des tendances.",
+ "changes": "Le 1er janvier s'aggrave encore : 43,5 mm au lieu de 33,4 mm, et 89 % des scénarios à 60 km/h ou plus au lieu de 59 % (rafales médianes 68 km/h). Le 2, un peu moins arrosé (19,5 mm au lieu de 23,4 mm) et moins venteux (22 % des scénarios à 60 km/h ou plus au lieu de 44 %). Le 3 devient plutôt sec (20 % au lieu de 46 %). Le 7, plus doux (11° au lieu de 8°). Vol VFR à Brive : verdicts inchangés.",
  "days": {
-  "2026-12-30": ["rain", "Sec la journée, pluie le soir", "Demain"],
-  "2026-12-31": ["rain", "Pluvieux, venteux en fin de nuit selon AROME et Météo-France", "Pluie"],
-  "2027-01-01": ["wind", "Très pluvieux, vent fort", "Vent fort"],
-  "2027-01-02": ["wind", "Très pluvieux, vent fort possible", "Vent fort"],
-  "2027-01-03": ["cloud", "Incertain, venteux selon ICON, froid", "Tendance"],
-  "2027-01-04": ["rain", "Pluie probable, froid", "Pluie"],
-  "2027-01-05": ["rain", "Pluvieux, venteux selon GFS", "Pluie"],
-  "2027-01-06": ["rain", "Pluie probable, venteux selon ECMWF", "Pluie"],
-  "2027-01-07": ["rain", "Pluie probable", "Pluie"]
+  "2026-12-31": ["rain", "Pluvieux, venteux tôt le matin selon AROME et Météo-France", "Demain"],
+  "2027-01-01": ["wind", "Très pluvieux, vent fort à très fort", "Vent fort"],
+  "2027-01-02": ["wind", "Pluvieux la nuit et le matin, vent fort possible la nuit", "Vent fort"],
+  "2027-01-03": ["cloud", "Plutôt sec, froid", "Tendance"],
+  "2027-01-04": ["cloud", "Incertain, froid", "Tendance"],
+  "2027-01-05": ["rain", "Pluvieux, venteux selon ECMWF", "Pluie"],
+  "2027-01-06": ["rain", "Pluvieux, doux", "Pluie"],
+  "2027-01-07": ["rain", "Pluie probable, venteux selon ECMWF", "Pluie"],
+  "2027-01-08": ["cloud", "Incertain", "Tendance"]
  },
  "tips": [
-  "Sorties moto : demain jusqu'en fin d'après-midi, au sec ; éviter absolument le 1er (pluie forte et rafales de 60 à 75 km/h de travers) et le 2.",
-  "Jardin : rentrer ou fixer mobilier, trampoline, parasols et poubelles dès le 31 ; prudence sous les arbres le 1er et le 2 ; vérifier gouttières et évacuations avant le 1er.",
-  "Linge : séchage dehors demain matin seulement.",
-  "Vêtements : imperméable dès demain soir, tenue chaude le 3 et le 4 (gelées le matin)."
+  "Sorties moto : pas de créneau sec avant le 3 ; éviter absolument le 1er (pluie forte et rafales de 60 à 90 km/h de travers) et la nuit du 1er au 2.",
+  "Jardin : rentrer ou fixer mobilier, trampoline, parasols et poubelles dès demain ; prudence sous les arbres le 1er (branches) ; vérifier gouttières et évacuations avant le 1er.",
+  "Linge : pas de séchage dehors avant le 3.",
+  "Vêtements : imperméable demain et le 1er, tenue chaude le 3 et le 4 (gelées le matin)."
  ]
 }
