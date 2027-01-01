@@ -1,22 +1,22 @@
 {
- "headline": "DEMAIN vendredi 1er janvier, <b>journée de pluie forte et de vent fort</b> : pluie quasi certaine toute la journée, environ 38 mm en médiane (jusqu'à 49 mm), de 36,6 mm (ECMWF) à 51,9 mm (UKMO). <b>Vent fort de secteur sud-ouest</b> : rafales médianes 67 km/h, 90 % des scénarios à 60 km/h ou plus et 2 % à 80 km/h ou plus ; pic en début d'après-midi, GFS 85 km/h vers 15h, ECMWF 71 km/h vers 13h, ICON 68 km/h, AROME 67 km/h et Météo-France 66 km/h vers 14h, UKMO 60 km/h vers 14h. Pas d'orage. 3 à 9°. Le 2, encore environ 15 mm, surtout la nuit et le matin, vent faiblissant (rafales 34 km/h). Puis <b>sec et froid le 3</b> (-1 à 5°), incertain le 4, et le 5 pluie probable et froid avec du vent selon ECMWF (53 km/h vers 19h). Radoucissement à partir du 6. <b>Vol VFR à Brive demain</b> : matin VFR spécial (VFR 4 %), après-midi VFR spécial (VFR 6 %). Prochain créneau VFR probable : le 2 au matin (VFR 64 %).",
- "agreement": "Demain 1er, très bon accord sur un gros cumul : tous les modèles entre 36,6 mm (ECMWF) et 51,9 mm (UKMO), AROME et Météo-France à 48,6 mm. Vent : tous les modèles au-dessus de 60 km/h entre 13h et 15h, de 60 km/h (UKMO) à 85 km/h (GFS). Le 2, de 8,6 mm (AIFS) à 20,7 mm (GFS), rafales de 32 à 36 km/h pour tous. Le 3, tous les modèles sous 0,3 mm. Le 5, seul ECMWF donne de la pluie (8,6 mm) et du vent (53 km/h). Orage : aucun modèle n'en prévoit. Au-delà du 2, ce sont des tendances.",
- "changes": "Le 1er un peu moins arrosé (37,8 mm au lieu de 43,5 mm), vent fort toujours aussi probable (90 % des scénarios à 60 km/h ou plus). Le 2 aussi un peu moins arrosé (15,0 mm au lieu de 19,5 mm). Le 5 nettement plus froid (maximale 3° au lieu de 10°). Le 8 devient pluvieux (59 % au lieu de 32 %) et plus doux. Vol VFR à Brive : le matin du 2 passe de VFR spécial à VFR probable.",
+ "headline": "DEMAIN samedi 2, <b>pluie la nuit et le matin</b> : risque 100 % jusqu'à midi, encore 66 % l'après-midi, puis fin de la pluie en soirée (17 %). Environ 15 mm, de 11,5 mm (UKMO) à 21,9 mm (GFS). Vent modéré de nord-ouest (rafales médianes 36 km/h), pas d'orage. 2 à 7°. Puis <b>sec et froid le 3</b> (6 %, -1 à 6°), incertain le 4 (surtout le matin), le 5 pluie probable mais faible avec du vent selon ECMWF seul (53 km/h vers 19h). Retour d'un temps pluvieux et doux du 6 au 8, avec encore du vent selon ECMWF le 8 (57 km/h vers 18h). <b>Vol VFR à Brive demain</b> : matin VFR spécial (VFR 39 %), après-midi VFR probable (VFR 83 %).",
+ "agreement": "Demain 2, bon accord : tous les modèles entre 11,5 mm (UKMO) et 21,9 mm (GFS), rafales de 27 à 39 km/h. Le 3, tous sous 1 mm. Le 4, de 0,5 mm (ECMWF) à 3,0 mm (UKMO). Le 5, seul ECMWF donne du vent fort (53 km/h), les autres restent sous 20 km/h. Du 6 au 8, GFS reste sec alors qu'ECMWF, AIFS et UKMO donnent de la pluie (jusqu'à 40,4 mm pour UKMO le 7). Orage : aucun modèle n'en prévoit. Au-delà du 3, ce sont des tendances.",
+ "changes": "Demain 2, pluie inchangée (15 mm). Le 5 nettement plus doux (maximale 11° au lieu de 3°) et moins venteux en médiane (19 km/h au lieu de 39). Le 9 plus frais (6° au lieu de 10°). Vol VFR à Brive : le matin de demain passe de VFR probable à VFR spécial.",
  "days": {
-  "2027-01-01": ["wind", "Très pluvieux, vent fort", "Demain"],
-  "2027-01-02": ["rain", "Pluvieux la nuit et le matin", "Pluie"],
-  "2027-01-03": ["cloud", "Sec, froid", "Tendance"],
+  "2027-01-02": ["rain", "Pluvieux la nuit et le matin", "Demain"],
+  "2027-01-03": ["sun", "Sec, froid", "Tendance"],
   "2027-01-04": ["cloud", "Incertain, froid", "Tendance"],
-  "2027-01-05": ["rain", "Pluie probable, venteux selon ECMWF, froid", "Pluie"],
-  "2027-01-06": ["rain", "Pluvieux", "Pluie"],
+  "2027-01-05": ["rain", "Pluie probable, venteux selon ECMWF", "Pluie"],
+  "2027-01-06": ["rain", "Pluvieux, doux", "Pluie"],
   "2027-01-07": ["rain", "Pluvieux, doux", "Pluie"],
-  "2027-01-08": ["rain", "Pluie probable, doux", "Pluie"],
-  "2027-01-09": ["cloud", "Incertain", "Tendance"]
+  "2027-01-08": ["rain", "Pluvieux, venteux selon ECMWF", "Pluie"],
+  "2027-01-09": ["cloud", "Incertain, frais", "Tendance"],
+  "2027-01-10": ["cloud", "Incertain", "Tendance"]
  },
  "tips": [
-  "Sorties moto : éviter demain (pluie forte et rafales de 60 à 85 km/h de travers, surtout entre 13h et 15h) ; premier créneau sec le 3.",
-  "Jardin : rentrer ou fixer ce soir mobilier, trampoline, parasols et poubelles ; prudence sous les arbres demain (branches) ; surveiller gouttières et évacuations.",
-  "Linge : pas de séchage dehors avant le 3.",
-  "Vêtements : imperméable demain et le 2 au matin, tenue chaude le 3 et le 5 (gelées le matin)."
+  "Sorties moto : éviter demain matin (pluie) ; le 3 est le meilleur créneau, au sec mais froid (gelée le matin).",
+  "Jardin : pas d'arrosage utile avec les cumuls du 1er et du 2 ; vent faible le 3 et le 4.",
+  "Linge : séchage dehors possible le 3 seulement.",
+  "Vêtements : imperméable demain matin, tenue chaude le 3 et le 4 (gelées à -1 et -2°)."
  ]
 }
